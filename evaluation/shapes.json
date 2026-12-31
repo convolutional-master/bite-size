@@ -1,0 +1,3124 @@
+{
+ "leaves": 340,
+ "new_species_leaves": 302,
+ "not_found": 0,
+ "methods": {
+  "Bite Size": {
+   "typical": 2.69,
+   "average": 8.58,
+   "lean": -6.43,
+   "within_5": 61.18,
+   "new_typical": 2.62,
+   "new_average": 8.44,
+   "average_0_10": 2.07,
+   "average_10_25": 4.58,
+   "average_25_100": 21.75
+  },
+  "Fill the holes only": {
+   "typical": 12.5,
+   "average": 19.5,
+   "lean": -19.48,
+   "within_5": 32.94,
+   "new_typical": 11.86,
+   "new_average": 19.43,
+   "average_0_10": 3.56,
+   "average_10_25": 15.82,
+   "average_25_100": 46.32
+  },
+  "Stretch a string round it": {
+   "typical": 5.41,
+   "average": 11.52,
+   "lean": -1.37,
+   "within_5": 47.35,
+   "new_typical": 5.17,
+   "new_average": 10.29,
+   "average_0_10": 7.4,
+   "average_10_25": 7.09,
+   "average_25_100": 21.54
+  },
+  "Smooth over the gaps": {
+   "typical": 5.67,
+   "average": 13.76,
+   "lean": -11.98,
+   "within_5": 48.82,
+   "new_typical": 4.82,
+   "new_average": 13.55,
+   "average_0_10": 2.3,
+   "average_10_25": 7.3,
+   "average_25_100": 36.42
+  },
+  "Mirror the other half": {
+   "typical": 5.79,
+   "average": 12.25,
+   "lean": -8.17,
+   "within_5": 46.76,
+   "new_typical": 5.19,
+   "new_average": 12.14,
+   "average_0_10": 4.09,
+   "average_10_25": 4.88,
+   "average_25_100": 30.85
+  }
+ },
+ "rows": [
+  {
+   "kind": "1. Quercus suber",
+   "true": 4.78,
+   "Bite Size": 4.778375044060628,
+   "Fill the holes only": 4.778375044060623,
+   "Stretch a string round it": 6.147131628088765,
+   "Smooth over the gaps": 4.95844144421479,
+   "Mirror the other half": 6.754541139923198
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 61.28,
+   "Bite Size": 42.03665571873458,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.070021621878485,
+   "Smooth over the gaps": 6.217131528951791,
+   "Mirror the other half": 19.04116752234265
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 23.08,
+   "Bite Size": 11.653169505724659,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.34075351413492,
+   "Smooth over the gaps": 8.804750443192134,
+   "Mirror the other half": 12.458667109395538
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 16.67,
+   "Bite Size": 12.891695989521473,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.690886953874916,
+   "Smooth over the gaps": 9.155630672346726,
+   "Mirror the other half": 10.666514884170986
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 5.52,
+   "Bite Size": 5.296553207506587,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.356460903185081,
+   "Smooth over the gaps": 4.843720452764943,
+   "Mirror the other half": 6.989517044704396
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 2.03,
+   "Bite Size": 2.031293206747166,
+   "Fill the holes only": 2.0312932067471645,
+   "Stretch a string round it": 3.3069129035559586,
+   "Smooth over the gaps": 2.45276308694804,
+   "Mirror the other half": 4.667458964929594
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 3.79,
+   "Bite Size": 3.9772881632209516,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.228582919962466,
+   "Smooth over the gaps": 1.942016923290335,
+   "Mirror the other half": 6.414245051962664
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 25.81,
+   "Bite Size": 30.200037259559405,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.065965092402465,
+   "Smooth over the gaps": 16.954811182223693,
+   "Mirror the other half": 17.404483390512404
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 3.59,
+   "Bite Size": 3.589201381546486,
+   "Fill the holes only": 3.5892013815464807,
+   "Stretch a string round it": 5.401554762497584,
+   "Smooth over the gaps": 3.970961989412636,
+   "Mirror the other half": 5.85992346447155
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 2.1,
+   "Bite Size": 2.516263431035743,
+   "Fill the holes only": 2.1030224065476277,
+   "Stretch a string round it": 4.536344440070151,
+   "Smooth over the gaps": 2.6834251523222274,
+   "Mirror the other half": 5.36949657643595
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 5.85,
+   "Bite Size": 5.851478107751177,
+   "Fill the holes only": 5.8514781077511735,
+   "Stretch a string round it": 7.5913185096553315,
+   "Smooth over the gaps": 6.319915539781662,
+   "Mirror the other half": 7.917775250880432
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 49.37,
+   "Bite Size": 53.561960147096556,
+   "Fill the holes only": 0.30163934426229444,
+   "Stretch a string round it": 43.50811485642946,
+   "Smooth over the gaps": 4.218324765648629,
+   "Mirror the other half": 23.581093307062872
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 10.37,
+   "Bite Size": 11.654978244177117,
+   "Fill the holes only": 10.36750041548945,
+   "Stretch a string round it": 18.677020799366684,
+   "Smooth over the gaps": 12.654742744931324,
+   "Mirror the other half": 16.910440719093334
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 24.26,
+   "Bite Size": 29.090658502249482,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.59853930202532,
+   "Smooth over the gaps": 26.19147649837584,
+   "Mirror the other half": 19.38285560791073
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 8.21,
+   "Bite Size": 6.956647785558182,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.035840834113955,
+   "Smooth over the gaps": 8.634527159452976,
+   "Mirror the other half": 12.368860464383602
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 46.93,
+   "Bite Size": 19.146977144808947,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.57792473158227,
+   "Smooth over the gaps": 17.687434800356804,
+   "Mirror the other half": 18.52871636788076
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 82.83,
+   "Bite Size": 42.808984200479266,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.982417157762534,
+   "Smooth over the gaps": 4.858108108108105,
+   "Mirror the other half": 15.286969077126699
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 4.11,
+   "Bite Size": 10.229977850918049,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.40471869328494,
+   "Smooth over the gaps": 2.8103359404764605,
+   "Mirror the other half": 5.705464112543757
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 13.87,
+   "Bite Size": 12.514443957445113,
+   "Fill the holes only": 2.9858165429480388,
+   "Stretch a string round it": 17.86298807575404,
+   "Smooth over the gaps": 11.119094846779742,
+   "Mirror the other half": 14.000763784847681
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 3.27,
+   "Bite Size": 3.264247328487574,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.632973208014183,
+   "Smooth over the gaps": 4.462786793508677,
+   "Mirror the other half": 5.38275025978524
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 17.36,
+   "Bite Size": 12.219522528988076,
+   "Fill the holes only": 4.456302821540836,
+   "Stretch a string round it": 16.48307350582041,
+   "Smooth over the gaps": 10.537029856533541,
+   "Mirror the other half": 11.247978318835516
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 5.93,
+   "Bite Size": 6.3308903789178235,
+   "Fill the holes only": 3.50304146675805,
+   "Stretch a string round it": 10.091001616476081,
+   "Smooth over the gaps": 6.05254926493588,
+   "Mirror the other half": 8.716530407561617
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 27.85,
+   "Bite Size": 19.320795816237432,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 28.990166101975046,
+   "Smooth over the gaps": 24.129862791149414,
+   "Mirror the other half": 17.976155248613512
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 3.23,
+   "Bite Size": 3.3556894739627836,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.922889066585981,
+   "Smooth over the gaps": 5.355873467211659,
+   "Mirror the other half": 6.9543125036398585
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 4.0,
+   "Bite Size": 10.800838049970293,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.781689082872758,
+   "Smooth over the gaps": 5.697023794764988,
+   "Mirror the other half": 7.268190795087892
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 2.45,
+   "Bite Size": 2.4509729111026326,
+   "Fill the holes only": 2.4509729111026335,
+   "Stretch a string round it": 43.72584408152485,
+   "Smooth over the gaps": 12.918080135148024,
+   "Mirror the other half": 13.65097806116935
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 5.51,
+   "Bite Size": 4.93573264781491,
+   "Fill the holes only": 4.287809507376417,
+   "Stretch a string round it": 45.049737895736165,
+   "Smooth over the gaps": 16.828268692522997,
+   "Mirror the other half": 14.46414803392444
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.22,
+   "Bite Size": 2.2310709438802143,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 47.695830474397226,
+   "Smooth over the gaps": 14.050659464561976,
+   "Mirror the other half": 13.225853419634937
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 36.51,
+   "Bite Size": 19.663418954827282,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 57.085628969171886,
+   "Smooth over the gaps": 13.708535064166261,
+   "Mirror the other half": 23.690311483378824
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 5.87,
+   "Bite Size": 0.7013259888128567,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 37.84136858475894,
+   "Smooth over the gaps": 8.088148333092416,
+   "Mirror the other half": 12.711843254711097
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 33.24,
+   "Bite Size": 2.2011935905820796,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 37.35140089028541,
+   "Smooth over the gaps": 7.744659520320818,
+   "Mirror the other half": 19.891852075067384
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 7.26,
+   "Bite Size": 2.752362269575765,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 44.02506507610888,
+   "Smooth over the gaps": 13.234999398773494,
+   "Mirror the other half": 15.618300178012245
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 11.36,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 47.59671336442628,
+   "Smooth over the gaps": 8.770032295411612,
+   "Mirror the other half": 17.915787165218344
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 30.83,
+   "Bite Size": 2.7411446445177106,
+   "Fill the holes only": 2.7411446445177123,
+   "Stretch a string round it": 38.563513784126556,
+   "Smooth over the gaps": 10.878069563870163,
+   "Mirror the other half": 21.03131703131703
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 24.09,
+   "Bite Size": 5.0171252211223605,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 52.84621205751282,
+   "Smooth over the gaps": 18.422498787780828,
+   "Mirror the other half": 23.466973979498995
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 27.17,
+   "Bite Size": 12.094541139240507,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 52.095840653596184,
+   "Smooth over the gaps": 12.840978173474793,
+   "Mirror the other half": 19.123266732176003
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 22.7,
+   "Bite Size": 6.140681544028951,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 47.06507642919404,
+   "Smooth over the gaps": 14.530413291226141,
+   "Mirror the other half": 16.87032585470085
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.68,
+   "Bite Size": 1.1070110701107012,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 48.05885573739147,
+   "Smooth over the gaps": 13.465770879184525,
+   "Mirror the other half": 11.7340383110074
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 2.78,
+   "Bite Size": 2.4226923971169496,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 52.80994895090741,
+   "Smooth over the gaps": 15.052559137463394,
+   "Mirror the other half": 10.099394493316582
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 16.64,
+   "Bite Size": 1.865849246996554,
+   "Fill the holes only": 0.4038491266038058,
+   "Stretch a string round it": 52.33149600473512,
+   "Smooth over the gaps": 14.562060734650572,
+   "Mirror the other half": 22.059246041947045
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 21.58,
+   "Bite Size": 11.366238075487349,
+   "Fill the holes only": 2.828352643736698,
+   "Stretch a string round it": 44.93336219425461,
+   "Smooth over the gaps": 20.593350079519613,
+   "Mirror the other half": 17.134835817654448
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 19.83,
+   "Bite Size": 14.63996054362122,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.70005019417219,
+   "Smooth over the gaps": 13.543141009630066,
+   "Mirror the other half": 11.78785819458602
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 14.51,
+   "Bite Size": 14.455851231482733,
+   "Fill the holes only": 1.3346835968943926,
+   "Stretch a string round it": 18.894746952976583,
+   "Smooth over the gaps": 15.517164710067588,
+   "Mirror the other half": 12.876894503932313
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.41,
+   "Bite Size": 5.639515977202321,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.07561639317226,
+   "Smooth over the gaps": 2.933201873305402,
+   "Mirror the other half": 7.219548315438729
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 56.69,
+   "Bite Size": 58.48690591658584,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.09832172898137,
+   "Smooth over the gaps": 2.30540972380735,
+   "Mirror the other half": 12.89748155685576
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.3,
+   "Bite Size": 3.326580919141874,
+   "Fill the holes only": 1.9675782700160904,
+   "Stretch a string round it": 9.790703500421326,
+   "Smooth over the gaps": 5.08482699127768,
+   "Mirror the other half": 6.769288706868148
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 35.34,
+   "Bite Size": 39.376819407008085,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 35.30765336646877,
+   "Smooth over the gaps": 27.669865445470688,
+   "Mirror the other half": 25.887067011124586
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 11.64,
+   "Bite Size": 14.056943117849087,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.272630326893896,
+   "Smooth over the gaps": 8.145091225021716,
+   "Mirror the other half": 14.839203366962684
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 7.27,
+   "Bite Size": 9.315175859704125,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.500708978503772,
+   "Smooth over the gaps": 4.354385384806148,
+   "Mirror the other half": 10.398435684968632
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 2.2,
+   "Bite Size": 2.2027383060510517,
+   "Fill the holes only": 2.2027383060510553,
+   "Stretch a string round it": 11.375956476643378,
+   "Smooth over the gaps": 4.86933871103269,
+   "Mirror the other half": 6.0183455775536405
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 4.78,
+   "Bite Size": 3.373162467198288,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.843946277401257,
+   "Smooth over the gaps": 2.8758002560819507,
+   "Mirror the other half": 5.621360672871145
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 7.57,
+   "Bite Size": 7.613448192457254,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.238587885801135,
+   "Smooth over the gaps": 9.644254389955421,
+   "Mirror the other half": 11.862330931165467
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.02,
+   "Bite Size": 3.0153015301530153,
+   "Fill the holes only": 3.015301530153014,
+   "Stretch a string round it": 8.95167678901505,
+   "Smooth over the gaps": 4.739100804891971,
+   "Mirror the other half": 8.676766606632057
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 50.98,
+   "Bite Size": 16.129097327281897,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.949794460543167,
+   "Smooth over the gaps": 18.19183472700443,
+   "Mirror the other half": 18.172514907602388
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 2.55,
+   "Bite Size": 2.5473977926704703,
+   "Fill the holes only": 2.5473977926704694,
+   "Stretch a string round it": 3.986205373031748,
+   "Smooth over the gaps": 2.82097783961045,
+   "Mirror the other half": 4.836453429673149
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 14.26,
+   "Bite Size": 13.99740002316811,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.646671094987484,
+   "Smooth over the gaps": 7.946435951836439,
+   "Mirror the other half": 12.457091947698029
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 22.22,
+   "Bite Size": 17.533813058056737,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.435206001813466,
+   "Smooth over the gaps": 1.7681640712650881,
+   "Mirror the other half": 9.646660612565016
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 7.95,
+   "Bite Size": 7.953574011968173,
+   "Fill the holes only": 7.9535740119681675,
+   "Stretch a string round it": 9.11894559148163,
+   "Smooth over the gaps": 8.233173076923073,
+   "Mirror the other half": 10.767220221209318
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 7.84,
+   "Bite Size": 7.463477164620258,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.42873317398415,
+   "Smooth over the gaps": 7.004375738605518,
+   "Mirror the other half": 6.832775134927571
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 48.51,
+   "Bite Size": 63.1770107590744,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.87370618422197,
+   "Smooth over the gaps": 1.3765677577240787,
+   "Mirror the other half": 10.141588316176742
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 6.04,
+   "Bite Size": 5.909327516545622,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.348149232965984,
+   "Smooth over the gaps": 4.691482016194836,
+   "Mirror the other half": 6.983753583768282
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 2.24,
+   "Bite Size": 2.3273625694873377,
+   "Fill the holes only": 1.2316993953929933,
+   "Stretch a string round it": 3.5392292019959304,
+   "Smooth over the gaps": 2.405727334444241,
+   "Mirror the other half": 4.184490844532773
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 43.23,
+   "Bite Size": 15.804005112910097,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.205649058745916,
+   "Smooth over the gaps": 4.045838593765172,
+   "Mirror the other half": 10.878193101457645
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 4.06,
+   "Bite Size": 4.011214394870793,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.373567124280731,
+   "Smooth over the gaps": 3.965973100356368,
+   "Mirror the other half": 7.150954720252523
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 6.17,
+   "Bite Size": 6.134410295639652,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.637897253677817,
+   "Smooth over the gaps": 5.664281111148794,
+   "Mirror the other half": 8.991852360852072
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 75.21,
+   "Bite Size": 35.80072381814069,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.12201556522886,
+   "Smooth over the gaps": 11.467228135844342,
+   "Mirror the other half": 15.54398363399665
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 28.96,
+   "Bite Size": 26.321570222719416,
+   "Fill the holes only": 2.4925975773889664,
+   "Stretch a string round it": 28.873529816018383,
+   "Smooth over the gaps": 6.51147185588562,
+   "Mirror the other half": 12.383900928792569
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 39.99,
+   "Bite Size": 16.660435420321534,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.118638927639957,
+   "Smooth over the gaps": 4.141581210717826,
+   "Mirror the other half": 10.627929928448065
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 5.56,
+   "Bite Size": 6.018146319053635,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.349666797334375,
+   "Smooth over the gaps": 6.6773108285339555,
+   "Mirror the other half": 7.0184076963866415
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 49.5,
+   "Bite Size": 39.80891719745223,
+   "Fill the holes only": 5.894413121476161,
+   "Stretch a string round it": 13.085818624467437,
+   "Smooth over the gaps": 7.82802022447735,
+   "Mirror the other half": 11.423550087873458
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 2.76,
+   "Bite Size": 2.784501765367952,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.364191694057963,
+   "Smooth over the gaps": 3.6269984409867617,
+   "Mirror the other half": 4.531690034218572
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 25.18,
+   "Bite Size": 29.993961226912106,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.274047097615586,
+   "Smooth over the gaps": 10.525895566082932,
+   "Mirror the other half": 13.64465336107472
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 81.87,
+   "Bite Size": 34.540902731757605,
+   "Fill the holes only": 3.7253627896902786,
+   "Stretch a string round it": 31.00504462553356,
+   "Smooth over the gaps": 8.969895556010654,
+   "Mirror the other half": 22.242630980495058
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 79.22,
+   "Bite Size": 17.85912368275097,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.777145566619257,
+   "Smooth over the gaps": 10.089849441476439,
+   "Mirror the other half": 17.012215622548467
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 10.03,
+   "Bite Size": 11.012391863455694,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.56450130769774,
+   "Smooth over the gaps": 7.14285714285714,
+   "Mirror the other half": 11.606967396158996
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 20.12,
+   "Bite Size": 16.478025717253484,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.385454036364912,
+   "Smooth over the gaps": 11.037140186559336,
+   "Mirror the other half": 16.615412122295727
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 2.36,
+   "Bite Size": 2.3563025210084034,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.365519937451135,
+   "Smooth over the gaps": 3.2844467380266695,
+   "Mirror the other half": 5.914170040485834
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 36.28,
+   "Bite Size": 18.16776188635485,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.412081092263138,
+   "Smooth over the gaps": 6.56996587030717,
+   "Mirror the other half": 8.713275455643076
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 2.49,
+   "Bite Size": 7.827642141163748,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.849286119272207,
+   "Smooth over the gaps": 9.481358943724539,
+   "Mirror the other half": 13.575384135402857
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 8.6,
+   "Bite Size": 7.134414498834002,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.867944812757568,
+   "Smooth over the gaps": 6.237837721608807,
+   "Mirror the other half": 12.18394739756925
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 11.81,
+   "Bite Size": 8.124055402579657,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 28.634262051220194,
+   "Smooth over the gaps": 15.225323323208585,
+   "Mirror the other half": 13.862010734008168
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 4.75,
+   "Bite Size": 8.785988140880622,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.28196073964385,
+   "Smooth over the gaps": 15.030280174804233,
+   "Mirror the other half": 16.060001753155685
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 21.62,
+   "Bite Size": 12.830517922493396,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.46584997482799,
+   "Smooth over the gaps": 18.39776749251293,
+   "Mirror the other half": 15.590237033560195
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 29.73,
+   "Bite Size": 13.703489434261007,
+   "Fill the holes only": 0.1391776188295002,
+   "Stretch a string round it": 39.82504750682081,
+   "Smooth over the gaps": 9.65988779803647,
+   "Mirror the other half": 16.418944822908376
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 57.5,
+   "Bite Size": 22.03121139751297,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 42.327840891785705,
+   "Smooth over the gaps": 12.729577140223524,
+   "Mirror the other half": 23.837583460703083
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 26.87,
+   "Bite Size": 10.515275182119836,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.292447860175393,
+   "Smooth over the gaps": 9.880542360728784,
+   "Mirror the other half": 13.88195565996183
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 9.13,
+   "Bite Size": 8.471307071936206,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.45863742310191,
+   "Smooth over the gaps": 14.805041449778289,
+   "Mirror the other half": 16.707897464894916
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 16.88,
+   "Bite Size": 1.1135242582640066,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.952809335321028,
+   "Smooth over the gaps": 9.05135931204929,
+   "Mirror the other half": 16.386018426294825
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.49,
+   "Bite Size": 2.464222203404183,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.18235135078926,
+   "Smooth over the gaps": 2.6661596315544878,
+   "Mirror the other half": 5.555327784838671
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 15.26,
+   "Bite Size": 16.09786144636292,
+   "Fill the holes only": 0.6767688276176353,
+   "Stretch a string round it": 16.570006699205663,
+   "Smooth over the gaps": 14.277847702957835,
+   "Mirror the other half": 16.344234607707662
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.37,
+   "Bite Size": 2.3719342983574587,
+   "Fill the holes only": 2.3719342983574587,
+   "Stretch a string round it": 3.684862835050595,
+   "Smooth over the gaps": 2.50538339106825,
+   "Mirror the other half": 7.439735476071963
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 4.72,
+   "Bite Size": 4.716857824396301,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.964397433003321,
+   "Smooth over the gaps": 4.794632362544082,
+   "Mirror the other half": 8.017097252452599
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 8.09,
+   "Bite Size": 7.783421292805841,
+   "Fill the holes only": 2.285245763780852,
+   "Stretch a string round it": 9.971526526817364,
+   "Smooth over the gaps": 7.555988702812366,
+   "Mirror the other half": 10.840207174371763
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 74.21,
+   "Bite Size": 45.33004656258559,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.450159196669121,
+   "Smooth over the gaps": 2.9115419359321826,
+   "Mirror the other half": 12.19757431031232
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 18.16,
+   "Bite Size": 18.064880568108457,
+   "Fill the holes only": 0.40999686126804713,
+   "Stretch a string round it": 19.142802535597102,
+   "Smooth over the gaps": 5.53570764020691,
+   "Mirror the other half": 16.984988717009518
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 8.05,
+   "Bite Size": 11.357122885502587,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.482661254742787,
+   "Smooth over the gaps": 8.39232825254641,
+   "Mirror the other half": 13.613992063897552
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.41,
+   "Bite Size": 2.4099156069630006,
+   "Fill the holes only": 2.409915606962998,
+   "Stretch a string round it": 4.226846001083229,
+   "Smooth over the gaps": 2.6293449581277994,
+   "Mirror the other half": 5.584106431733737
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 22.63,
+   "Bite Size": 22.426961187927656,
+   "Fill the holes only": 5.864112458654902,
+   "Stretch a string round it": 23.432398727703287,
+   "Smooth over the gaps": 22.444576911067582,
+   "Mirror the other half": 15.659824046920823
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 13.27,
+   "Bite Size": 13.268074065337894,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.263113980194547,
+   "Smooth over the gaps": 13.53118239112031,
+   "Mirror the other half": 19.220545266811662
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 8.95,
+   "Bite Size": 9.762598757382834,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.876626903125532,
+   "Smooth over the gaps": 2.670224207826588,
+   "Mirror the other half": 9.966326101098232
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 12.52,
+   "Bite Size": 12.284577027381681,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.058135840904763,
+   "Smooth over the gaps": 1.780379095851492,
+   "Mirror the other half": 11.291250110590113
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 10.54,
+   "Bite Size": 10.446194225721785,
+   "Fill the holes only": 8.359632041898879,
+   "Stretch a string round it": 19.017385628671455,
+   "Smooth over the gaps": 11.195939790916587,
+   "Mirror the other half": 16.967816511528866
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 4.17,
+   "Bite Size": 5.502598272069372,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.709880832882913,
+   "Smooth over the gaps": 5.312420138001528,
+   "Mirror the other half": 16.2920079073708
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 11.1,
+   "Bite Size": 11.597514634897813,
+   "Fill the holes only": 10.038408277375698,
+   "Stretch a string round it": 21.932251042989293,
+   "Smooth over the gaps": 10.968893026142268,
+   "Mirror the other half": 16.98772813848639
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 13.3,
+   "Bite Size": 12.408891139606808,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.279242310440218,
+   "Smooth over the gaps": 5.057831797686729,
+   "Mirror the other half": 6.373847313781966
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 13.18,
+   "Bite Size": 12.59041394335512,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.230546610687647,
+   "Smooth over the gaps": 3.206272617611583,
+   "Mirror the other half": 16.26805242507722
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 3.17,
+   "Bite Size": 3.1283692434069788,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.729390828650994,
+   "Smooth over the gaps": 3.775541427260054,
+   "Mirror the other half": 8.490550786491424
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.75,
+   "Bite Size": 11.552818811217815,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.062216031572312,
+   "Smooth over the gaps": 3.2424697218247145,
+   "Mirror the other half": 6.014374830485492
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 60.9,
+   "Bite Size": 13.721096970783295,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.587549744172826,
+   "Smooth over the gaps": 16.850924166522717,
+   "Mirror the other half": 19.4325885011298
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.39,
+   "Bite Size": 2.3721314533969458,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.428317096088223,
+   "Smooth over the gaps": 1.3466562525249803,
+   "Mirror the other half": 9.587046133339916
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 35.52,
+   "Bite Size": 10.278485573829563,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.673494188439598,
+   "Smooth over the gaps": 14.112719433323061,
+   "Mirror the other half": 15.834902699309483
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 7.24,
+   "Bite Size": 3.0111906567886866,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.05506039307317,
+   "Smooth over the gaps": 6.97885316803859,
+   "Mirror the other half": 7.500594577453623
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 16.84,
+   "Bite Size": 3.8338932477540815,
+   "Fill the holes only": 1.1539776927065537,
+   "Stretch a string round it": 16.04321670196218,
+   "Smooth over the gaps": 5.920092403003096,
+   "Mirror the other half": 14.642697228652812
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 57.8,
+   "Bite Size": 25.012394645513137,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.56594488188977,
+   "Smooth over the gaps": 13.111332388648467,
+   "Mirror the other half": 16.897126426255927
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 9.1,
+   "Bite Size": 3.7675166551803354,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.930661359512321,
+   "Smooth over the gaps": 12.460164045765632,
+   "Mirror the other half": 11.559946163252022
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 5.95,
+   "Bite Size": 7.751182855552464,
+   "Fill the holes only": 4.101728261708204,
+   "Stretch a string round it": 14.891340631499661,
+   "Smooth over the gaps": 9.979358670263816,
+   "Mirror the other half": 11.013763848866143
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 6.81,
+   "Bite Size": 3.048574598427476,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.986068419731067,
+   "Smooth over the gaps": 9.346359240816914,
+   "Mirror the other half": 8.587723766555088
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 10.93,
+   "Bite Size": 10.748876595592316,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.522802052896413,
+   "Smooth over the gaps": 12.12698076956974,
+   "Mirror the other half": 10.150491123727134
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 20.28,
+   "Bite Size": 16.630107907305856,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.586159932550753,
+   "Smooth over the gaps": 17.428363687331917,
+   "Mirror the other half": 16.946718241975134
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 74.06,
+   "Bite Size": 16.101827758096373,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 34.566482468580375,
+   "Smooth over the gaps": 17.825339310937792,
+   "Mirror the other half": 18.21960089233872
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 40.83,
+   "Bite Size": 14.264625696540902,
+   "Fill the holes only": 2.858477487794586,
+   "Stretch a string round it": 22.15070643642072,
+   "Smooth over the gaps": 10.316764742706896,
+   "Mirror the other half": 15.50519679672857
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 3.99,
+   "Bite Size": 3.124454311871679,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.244417083122089,
+   "Smooth over the gaps": 3.0361668393653063,
+   "Mirror the other half": 5.191523644442276
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 25.32,
+   "Bite Size": 10.894912078591233,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.263227186702867,
+   "Smooth over the gaps": 13.849449204406362,
+   "Mirror the other half": 13.318965517241377
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 6.05,
+   "Bite Size": 5.829412167516117,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.041600679825411,
+   "Smooth over the gaps": 6.160804803868047,
+   "Mirror the other half": 4.586137514743638
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 52.77,
+   "Bite Size": 52.37643726445666,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 45.655627687840685,
+   "Smooth over the gaps": 2.367067739474915,
+   "Mirror the other half": 25.90289449112978
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 8.26,
+   "Bite Size": 8.029459313813543,
+   "Fill the holes only": 5.1123878107542815,
+   "Stretch a string round it": 12.361995818610849,
+   "Smooth over the gaps": 8.602904611932116,
+   "Mirror the other half": 9.746792410067862
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 10.77,
+   "Bite Size": 10.284372964352299,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.63508445889888,
+   "Smooth over the gaps": 8.348153332491936,
+   "Mirror the other half": 10.191576911834144
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 23.18,
+   "Bite Size": 17.332773308347605,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.869096376754674,
+   "Smooth over the gaps": 1.1079761398626653,
+   "Mirror the other half": 7.071428571428573
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 8.48,
+   "Bite Size": 8.406813499020975,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.0357000795545,
+   "Smooth over the gaps": 8.922004046779753,
+   "Mirror the other half": 9.192412611812472
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 3.77,
+   "Bite Size": 3.7215262221484737,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.1930210625589455,
+   "Smooth over the gaps": 4.0831695534779495,
+   "Mirror the other half": 5.981905747850746
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 2.47,
+   "Bite Size": 2.2794717104190445,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.110829639012038,
+   "Smooth over the gaps": 1.6637679257047178,
+   "Mirror the other half": 4.4349952163282635
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 66.04,
+   "Bite Size": 12.308321406665303,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 46.91913800838478,
+   "Smooth over the gaps": 15.159607348614102,
+   "Mirror the other half": 21.799576087699702
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 5.08,
+   "Bite Size": 4.804712016607928,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.082380801432066,
+   "Smooth over the gaps": 5.679926525457779,
+   "Mirror the other half": 6.98536695819535
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 80.57,
+   "Bite Size": 79.66328579519127,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.81432748538012,
+   "Smooth over the gaps": 3.4760828395137167,
+   "Mirror the other half": 12.256344754817572
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 13.49,
+   "Bite Size": 11.032466201271026,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.226693065934302,
+   "Smooth over the gaps": 2.043337768485076,
+   "Mirror the other half": 9.503374855951275
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 5.59,
+   "Bite Size": 9.962510632488685,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.34756786147476,
+   "Smooth over the gaps": 5.973439196376673,
+   "Mirror the other half": 9.968183297806432
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 4.45,
+   "Bite Size": 64.729904820219,
+   "Fill the holes only": 4.45477837181405,
+   "Stretch a string round it": 13.063105553234788,
+   "Smooth over the gaps": 5.243445692883897,
+   "Mirror the other half": 10.328579768159452
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 2.93,
+   "Bite Size": 5.999723399172712,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.818466919968639,
+   "Smooth over the gaps": 2.545686801011493,
+   "Mirror the other half": 9.148905144968044
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 64.48,
+   "Bite Size": 48.164135813001195,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 44.259136944077504,
+   "Smooth over the gaps": 14.29659510846568,
+   "Mirror the other half": 23.183312262958278
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 12.52,
+   "Bite Size": 12.731165592207425,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.997279039219368,
+   "Smooth over the gaps": 7.70742874205308,
+   "Mirror the other half": 9.345097703748062
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 22.6,
+   "Bite Size": 20.605014158436354,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.67802212139222,
+   "Smooth over the gaps": 13.800239952009596,
+   "Mirror the other half": 14.931845427501589
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 3.16,
+   "Bite Size": 14.412174153303365,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.1500376860749935,
+   "Smooth over the gaps": 1.7876958722029102,
+   "Mirror the other half": 6.7490274175620595
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 40.44,
+   "Bite Size": 19.68414943336286,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.171057970445414,
+   "Smooth over the gaps": 12.639133468452002,
+   "Mirror the other half": 20.818526772270076
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 6.66,
+   "Bite Size": 6.655097407614316,
+   "Fill the holes only": 6.655097407614319,
+   "Stretch a string round it": 8.292363925122325,
+   "Smooth over the gaps": 7.16489544052108,
+   "Mirror the other half": 9.454411289950649
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 5.97,
+   "Bite Size": 6.998480243161095,
+   "Fill the holes only": 0.32900630323957625,
+   "Stretch a string round it": 8.320723905976124,
+   "Smooth over the gaps": 6.376696296069639,
+   "Mirror the other half": 7.03521404915991
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 21.08,
+   "Bite Size": 22.908606645022065,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.201382291220778,
+   "Smooth over the gaps": 13.20616367894587,
+   "Mirror the other half": 14.800610201538401
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 19.68,
+   "Bite Size": 16.57875719542483,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.103420843277643,
+   "Smooth over the gaps": 13.995529788564143,
+   "Mirror the other half": 10.2991220157019
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 14.45,
+   "Bite Size": 14.454840220166627,
+   "Fill the holes only": 14.45484022016663,
+   "Stretch a string round it": 16.311431485418936,
+   "Smooth over the gaps": 15.195838004484308,
+   "Mirror the other half": 16.4940362739433
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 12.49,
+   "Bite Size": 12.300125450526693,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.889649239432211,
+   "Smooth over the gaps": 12.289646107581698,
+   "Mirror the other half": 11.139357988822308
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 59.98,
+   "Bite Size": 21.62625951511418,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.74329641799521,
+   "Smooth over the gaps": 15.215942626852408,
+   "Mirror the other half": 15.370361571720437
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 4.22,
+   "Bite Size": 3.776365090725382,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.366798883745583,
+   "Smooth over the gaps": 4.120277537733552,
+   "Mirror the other half": 6.399220266518146
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 3.89,
+   "Bite Size": 3.983651417344934,
+   "Fill the holes only": 0.49627340483549,
+   "Stretch a string round it": 7.507603920243322,
+   "Smooth over the gaps": 4.714074331969709,
+   "Mirror the other half": 9.731521488175732
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 65.5,
+   "Bite Size": 37.987882925164264,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 39.09691260768998,
+   "Smooth over the gaps": 27.567028804943682,
+   "Mirror the other half": 23.038146273272186
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 3.08,
+   "Bite Size": 3.961318405909413,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.512369055230414,
+   "Smooth over the gaps": 3.0590252061679757,
+   "Mirror the other half": 4.89435699823656
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 18.3,
+   "Bite Size": 18.259987716216024,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.761360609077272,
+   "Smooth over the gaps": 15.845122202288165,
+   "Mirror the other half": 18.286832110117945
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 15.39,
+   "Bite Size": 10.032987290191132,
+   "Fill the holes only": 3.6531767884045885,
+   "Stretch a string round it": 9.816869766491932,
+   "Smooth over the gaps": 5.187979918816399,
+   "Mirror the other half": 12.363553883811706
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 74.77,
+   "Bite Size": 21.88100847618274,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.177382798520814,
+   "Smooth over the gaps": 17.051499554303128,
+   "Mirror the other half": 15.078453884424036
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 58.85,
+   "Bite Size": 35.384403741844196,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 39.73790322580645,
+   "Smooth over the gaps": 16.017879948914427,
+   "Mirror the other half": 22.531925922435324
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 5.66,
+   "Bite Size": 5.555859533163349,
+   "Fill the holes only": 0.29920404791885513,
+   "Stretch a string round it": 5.980783057716188,
+   "Smooth over the gaps": 4.340500997561514,
+   "Mirror the other half": 7.765309394036546
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 2.94,
+   "Bite Size": 2.926488562947442,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 3.893095460360263,
+   "Smooth over the gaps": 3.002140231703343,
+   "Mirror the other half": 5.171766792890531
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 14.95,
+   "Bite Size": 15.070559489378677,
+   "Fill the holes only": 1.658583059068075,
+   "Stretch a string round it": 15.59352272868063,
+   "Smooth over the gaps": 14.10144872716269,
+   "Mirror the other half": 16.44652121122926
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 20.6,
+   "Bite Size": 38.23700543056633,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.137500529010964,
+   "Smooth over the gaps": 12.17326019673337,
+   "Mirror the other half": 11.45011045370985
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 46.67,
+   "Bite Size": 31.340160775245018,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.3296358228769,
+   "Smooth over the gaps": 4.740078683014404,
+   "Mirror the other half": 20.06410256410256
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 22.81,
+   "Bite Size": 18.98700417030356,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.40983876468582,
+   "Smooth over the gaps": 1.539685579997352,
+   "Mirror the other half": 12.12077377273385
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 17.92,
+   "Bite Size": 15.501057484375371,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.09875967546396,
+   "Smooth over the gaps": 13.53152167305003,
+   "Mirror the other half": 13.521006870553897
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 4.65,
+   "Bite Size": 6.568558436863834,
+   "Fill the holes only": 1.164288445669892,
+   "Stretch a string round it": 4.936264119167221,
+   "Smooth over the gaps": 2.4628340466945398,
+   "Mirror the other half": 5.427812120861974
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 63.44,
+   "Bite Size": 62.97373415783996,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 40.117833448856324,
+   "Smooth over the gaps": 25.274928950945263,
+   "Mirror the other half": 26.80343742435246
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.63,
+   "Bite Size": 2.942260895214217,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.185670968196877,
+   "Smooth over the gaps": 2.6119126896041456,
+   "Mirror the other half": 6.7208428811036836
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 11.0,
+   "Bite Size": 9.715337770853987,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.306404489171262,
+   "Smooth over the gaps": 8.116937711691374,
+   "Mirror the other half": 8.470926058865757
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.98,
+   "Bite Size": 2.9800197114953857,
+   "Fill the holes only": 2.9800197114953852,
+   "Stretch a string round it": 5.2169041700220635,
+   "Smooth over the gaps": 3.4265023277384343,
+   "Mirror the other half": 7.34821000752961
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 6.64,
+   "Bite Size": 6.5050590219224285,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.325410276549128,
+   "Smooth over the gaps": 5.370058244970233,
+   "Mirror the other half": 8.879119073054486
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 4.11,
+   "Bite Size": 4.075221336145346,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.211873872325802,
+   "Smooth over the gaps": 4.235113499287202,
+   "Mirror the other half": 8.004129532477933
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.72,
+   "Bite Size": 2.719099641703119,
+   "Fill the holes only": 2.7190996417031155,
+   "Stretch a string round it": 4.616578300788832,
+   "Smooth over the gaps": 2.894130554031815,
+   "Mirror the other half": 6.121929489627087
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 72.83,
+   "Bite Size": 69.15878023133544,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.84417285028372,
+   "Smooth over the gaps": 15.114680558570292,
+   "Mirror the other half": 13.735294117647056
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.87,
+   "Bite Size": 5.158431119244985,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 2.2595736025591284,
+   "Smooth over the gaps": 0.521303824149355,
+   "Mirror the other half": 2.9433366383900705
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 9.27,
+   "Bite Size": 7.189713300054883,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.845423276348885,
+   "Smooth over the gaps": 6.41684454634095,
+   "Mirror the other half": 7.32051047837774
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 23.95,
+   "Bite Size": 27.65595675398213,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.247867102642164,
+   "Smooth over the gaps": 11.440128814358086,
+   "Mirror the other half": 13.606497710859532
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.05,
+   "Bite Size": 2.0493326092548663,
+   "Fill the holes only": 2.0493326092548614,
+   "Stretch a string round it": 6.327729943966109,
+   "Smooth over the gaps": 2.1779465075785653,
+   "Mirror the other half": 6.15586833890136
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 4.08,
+   "Bite Size": 4.0865275829298096,
+   "Fill the holes only": 0.22440172616712273,
+   "Stretch a string round it": 7.197174258899775,
+   "Smooth over the gaps": 4.848702523121129,
+   "Mirror the other half": 6.813618443229618
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 4.9,
+   "Bite Size": 3.447983303072981,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.342344159774059,
+   "Smooth over the gaps": 2.9605880246260874,
+   "Mirror the other half": 4.865325776195018
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 47.01,
+   "Bite Size": 6.450218944457248,
+   "Fill the holes only": 0.10766580534022907,
+   "Stretch a string round it": 11.341360198760475,
+   "Smooth over the gaps": 3.9004468645497337,
+   "Mirror the other half": 6.737700680662861
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 21.92,
+   "Bite Size": 20.891425465416496,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.16533145752733,
+   "Smooth over the gaps": 4.451155462184875,
+   "Mirror the other half": 13.237354317565353
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 2.4,
+   "Bite Size": 2.4290741490454986,
+   "Fill the holes only": 0.421122888426273,
+   "Stretch a string round it": 5.789845594094389,
+   "Smooth over the gaps": 2.731985967526618,
+   "Mirror the other half": 3.833640270104355
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 39.8,
+   "Bite Size": 46.99641173573489,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.41657469649845,
+   "Smooth over the gaps": 7.672132754859429,
+   "Mirror the other half": 15.690399982093695
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 10.35,
+   "Bite Size": 10.352677476972648,
+   "Fill the holes only": 10.35267747697265,
+   "Stretch a string round it": 15.454485400977669,
+   "Smooth over the gaps": 10.88171294281487,
+   "Mirror the other half": 12.665051690606976
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 35.16,
+   "Bite Size": 19.465350684983708,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.21875665112319,
+   "Smooth over the gaps": 13.442280518523065,
+   "Mirror the other half": 13.41923061165964
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 43.08,
+   "Bite Size": 38.747945159048925,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.560428107588088,
+   "Smooth over the gaps": 6.544448466670117,
+   "Mirror the other half": 17.66032577742339
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 45.7,
+   "Bite Size": 15.661091675851823,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.494077659903184,
+   "Smooth over the gaps": 10.751052284598606,
+   "Mirror the other half": 10.560552929816536
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 6.97,
+   "Bite Size": 7.005976029112276,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.522198075131941,
+   "Smooth over the gaps": 7.751283325053815,
+   "Mirror the other half": 11.033568622440837
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 6.92,
+   "Bite Size": 6.922576670317635,
+   "Fill the holes only": 0.0036772141425611693,
+   "Stretch a string round it": 10.016379609867476,
+   "Smooth over the gaps": 7.5192572565423665,
+   "Mirror the other half": 6.68942799300003
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 12.01,
+   "Bite Size": 12.343079101002656,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.850912394071447,
+   "Smooth over the gaps": 6.139757466426133,
+   "Mirror the other half": 9.760680260638111
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 26.41,
+   "Bite Size": 19.97106488233441,
+   "Fill the holes only": 0.8298875169881148,
+   "Stretch a string round it": 28.385136616586102,
+   "Smooth over the gaps": 4.5941998748174395,
+   "Mirror the other half": 18.82123202556364
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 55.91,
+   "Bite Size": 48.74015748031496,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.98346601347214,
+   "Smooth over the gaps": 4.9613013857348065,
+   "Mirror the other half": 14.410033807754917
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 8.91,
+   "Bite Size": 9.061881578787622,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.641508513440987,
+   "Smooth over the gaps": 1.9748207087891934,
+   "Mirror the other half": 6.839382104922764
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 14.77,
+   "Bite Size": 10.38925197887527,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.06842828776539,
+   "Smooth over the gaps": 13.328075709779174,
+   "Mirror the other half": 16.776373274305357
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 4.25,
+   "Bite Size": 4.2517434664036795,
+   "Fill the holes only": 4.2517434664036795,
+   "Stretch a string round it": 12.376479255882488,
+   "Smooth over the gaps": 4.892993872512275,
+   "Mirror the other half": 7.696038960409002
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 6.47,
+   "Bite Size": 4.90053426042141,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.410100565807626,
+   "Smooth over the gaps": 6.565177061166583,
+   "Mirror the other half": 8.513025452524946
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 2.45,
+   "Bite Size": 16.366489223453307,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.146793026231606,
+   "Smooth over the gaps": 2.9154095429656968,
+   "Mirror the other half": 7.057275508675842
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 30.04,
+   "Bite Size": 19.59157106826133,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 34.60164107993647,
+   "Smooth over the gaps": 7.906630014443461,
+   "Mirror the other half": 20.344424593313004
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 2.64,
+   "Bite Size": 2.6401879418609755,
+   "Fill the holes only": 2.640187941860972,
+   "Stretch a string round it": 10.344723008491707,
+   "Smooth over the gaps": 3.2646160558464254,
+   "Mirror the other half": 5.480182033273295
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 2.18,
+   "Bite Size": 1.0946027585218254,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.453147065234901,
+   "Smooth over the gaps": 6.5045686851479045,
+   "Mirror the other half": 4.9646785651036085
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 2.21,
+   "Bite Size": 4.356066044508256,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.146268821355685,
+   "Smooth over the gaps": 5.279023252727666,
+   "Mirror the other half": 5.799615370111999
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 34.6,
+   "Bite Size": 18.579392541330257,
+   "Fill the holes only": 7.567803494138047,
+   "Stretch a string round it": 31.19968956430711,
+   "Smooth over the gaps": 21.002403945786874,
+   "Mirror the other half": 19.075469695361424
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 7.06,
+   "Bite Size": 5.296698085245124,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.188014231710032,
+   "Smooth over the gaps": 6.915337852273384,
+   "Mirror the other half": 7.938108684377343
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 5.08,
+   "Bite Size": 6.593201344788943,
+   "Fill the holes only": 1.5124660285950609,
+   "Stretch a string round it": 11.08463938696228,
+   "Smooth over the gaps": 5.492615724773941,
+   "Mirror the other half": 6.978041907312848
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 3.45,
+   "Bite Size": 3.446934949946157,
+   "Fill the holes only": 3.4469349499461566,
+   "Stretch a string round it": 8.75124856297469,
+   "Smooth over the gaps": 6.698334088084246,
+   "Mirror the other half": 6.355469165530381
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 12.99,
+   "Bite Size": 11.166636142434788,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.938368580060427,
+   "Smooth over the gaps": 5.57507439303625,
+   "Mirror the other half": 8.005563433071716
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 2.59,
+   "Bite Size": 1.325905623225117,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.687821675861817,
+   "Smooth over the gaps": 5.512549625264118,
+   "Mirror the other half": 5.4238349044972605
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 34.68,
+   "Bite Size": 12.201941465540196,
+   "Fill the holes only": 2.825335583956279,
+   "Stretch a string round it": 27.639559474881292,
+   "Smooth over the gaps": 17.944570135746606,
+   "Mirror the other half": 16.395426569235383
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 13.54,
+   "Bite Size": 5.947007911644454,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.00558512632131,
+   "Smooth over the gaps": 6.707888721519383,
+   "Mirror the other half": 10.745059308454351
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 36.23,
+   "Bite Size": 11.090372186316024,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.817170111287762,
+   "Smooth over the gaps": 4.156280969398485,
+   "Mirror the other half": 7.172566242983047
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 28.54,
+   "Bite Size": 5.5109503298762474,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.23108335335095,
+   "Smooth over the gaps": 18.130158300635912,
+   "Mirror the other half": 15.589035363046666
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 52.94,
+   "Bite Size": 17.052154195011337,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.635179153094466,
+   "Smooth over the gaps": 1.8250134192163148,
+   "Mirror the other half": 13.344914718888191
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 46.03,
+   "Bite Size": 16.369505072241008,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.407259407259405,
+   "Smooth over the gaps": 0.7840991976659328,
+   "Mirror the other half": 11.672077922077918
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 17.53,
+   "Bite Size": 12.188484674878259,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.35500282645562,
+   "Smooth over the gaps": 0.34135240572171766,
+   "Mirror the other half": 12.02468072894246
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 2.45,
+   "Bite Size": 2.4474474474474475,
+   "Fill the holes only": 2.4474474474474484,
+   "Stretch a string round it": 9.562917594654785,
+   "Smooth over the gaps": 2.615603687326684,
+   "Mirror the other half": 6.024444926592897
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 46.41,
+   "Bite Size": 15.741029641185648,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.226166995397769,
+   "Smooth over the gaps": 3.15581854043393,
+   "Mirror the other half": 4.693841538733013
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 49.32,
+   "Bite Size": 25.49458753266144,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.624895572264,
+   "Smooth over the gaps": 4.88444126757207,
+   "Mirror the other half": 13.854121709106604
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 13.13,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.790105208242764,
+   "Smooth over the gaps": 0.6811579685465308,
+   "Mirror the other half": 11.560074926411556
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 2.1,
+   "Bite Size": 1.5235862877234105,
+   "Fill the holes only": 1.5235862877234108,
+   "Stretch a string round it": 33.24726911618669,
+   "Smooth over the gaps": 2.3059781028970106,
+   "Mirror the other half": 11.599158337716986
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 21.98,
+   "Bite Size": 15.263798252405707,
+   "Fill the holes only": 0.09128847157016118,
+   "Stretch a string round it": 30.588022107456737,
+   "Smooth over the gaps": 2.1708594049291263,
+   "Mirror the other half": 16.19995624589805
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 5.45,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.627133872416886,
+   "Smooth over the gaps": 1.1649677553567717,
+   "Mirror the other half": 8.139984532095902
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 11.32,
+   "Bite Size": 10.889856876166771,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.609421586165771,
+   "Smooth over the gaps": 2.2334926363015706,
+   "Mirror the other half": 9.054618036653961
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 2.3,
+   "Bite Size": 2.2318027844859722,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 3.6297408697319233,
+   "Smooth over the gaps": 2.5146255535085205,
+   "Mirror the other half": 5.18837527309306
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 8.64,
+   "Bite Size": 8.246209701818671,
+   "Fill the holes only": 0.8176169192194438,
+   "Stretch a string round it": 9.6000662416163,
+   "Smooth over the gaps": 2.6552775647770033,
+   "Mirror the other half": 11.81687478797473
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 33.7,
+   "Bite Size": 18.803686383469973,
+   "Fill the holes only": 0.060209045807047,
+   "Stretch a string round it": 20.625478194338175,
+   "Smooth over the gaps": 4.733809316100002,
+   "Mirror the other half": 12.553209423863109
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 55.91,
+   "Bite Size": 11.84401653692875,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.33847760501276,
+   "Smooth over the gaps": 17.014935839001478,
+   "Mirror the other half": 18.63526985218288
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 25.24,
+   "Bite Size": 15.794326951989577,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.252738231545287,
+   "Smooth over the gaps": 2.042815167203027,
+   "Mirror the other half": 6.5682065882248235
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 48.05,
+   "Bite Size": 36.656075467229776,
+   "Fill the holes only": 3.28150424877961,
+   "Stretch a string round it": 29.306433495583995,
+   "Smooth over the gaps": 4.824457359743805,
+   "Mirror the other half": 14.066557789617418
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 13.37,
+   "Bite Size": 13.457608006201987,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.735752296317116,
+   "Smooth over the gaps": 5.197737932099367,
+   "Mirror the other half": 12.182650361152824
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 9.33,
+   "Bite Size": 9.243442212851118,
+   "Fill the holes only": 4.732340473421615,
+   "Stretch a string round it": 8.978333721617894,
+   "Smooth over the gaps": 7.0357829230346836,
+   "Mirror the other half": 9.209373826930989
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 22.7,
+   "Bite Size": 19.951884049414787,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.576991483147047,
+   "Smooth over the gaps": 5.571515626360235,
+   "Mirror the other half": 10.828496736324622
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 3.2,
+   "Bite Size": 3.179301737655605,
+   "Fill the holes only": 3.1793017376556043,
+   "Stretch a string round it": 4.74458874458874,
+   "Smooth over the gaps": 3.4650543209482687,
+   "Mirror the other half": 6.168493851664625
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 33.03,
+   "Bite Size": 31.573244536060677,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.905364220406646,
+   "Smooth over the gaps": 1.3788375104745954,
+   "Mirror the other half": 8.43765471391188
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 68.97,
+   "Bite Size": 33.64809250889994,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 43.99215719705042,
+   "Smooth over the gaps": 19.569076329803515,
+   "Mirror the other half": 20.51057136807719
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 6.84,
+   "Bite Size": 8.844659316826315,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.99474479554323,
+   "Smooth over the gaps": 6.584400250040511,
+   "Mirror the other half": 9.246513720197935
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 31.72,
+   "Bite Size": 27.581795957815743,
+   "Fill the holes only": 1.2864228146311274,
+   "Stretch a string round it": 18.178314491264135,
+   "Smooth over the gaps": 2.7336591325595627,
+   "Mirror the other half": 11.145213888356032
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 25.33,
+   "Bite Size": 29.31522992828845,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.43100285077196,
+   "Smooth over the gaps": 7.3762547025677305,
+   "Mirror the other half": 13.779973085392704
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 4.78,
+   "Bite Size": 4.716903122157514,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.3214986701973235,
+   "Smooth over the gaps": 4.638047834671266,
+   "Mirror the other half": 6.926831519795074
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 5.1,
+   "Bite Size": 5.288310874334065,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.0863115825071095,
+   "Smooth over the gaps": 5.144139478681165,
+   "Mirror the other half": 8.745735076542172
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 7.81,
+   "Bite Size": 8.577439715164266,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.485523776101067,
+   "Smooth over the gaps": 2.9857703631010812,
+   "Mirror the other half": 7.534198526832691
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 4.09,
+   "Bite Size": 2.139078531080683,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 2.864444274925626,
+   "Smooth over the gaps": 1.7085000450282384,
+   "Mirror the other half": 3.3339237815678935
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 4.79,
+   "Bite Size": 4.791399933100338,
+   "Fill the holes only": 4.791399933100338,
+   "Stretch a string round it": 6.14460982182451,
+   "Smooth over the gaps": 5.11426338054074,
+   "Mirror the other half": 7.27485143621025
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 3.88,
+   "Bite Size": 3.843092266991314,
+   "Fill the holes only": 1.2526296808318849,
+   "Stretch a string round it": 5.512164260654517,
+   "Smooth over the gaps": 2.824999112751536,
+   "Mirror the other half": 5.249498235171979
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 44.92,
+   "Bite Size": 32.644753436247825,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 40.21086044666138,
+   "Smooth over the gaps": 13.21197161369948,
+   "Mirror the other half": 17.236509150826805
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 61.75,
+   "Bite Size": 34.69084913437758,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.52569844316486,
+   "Smooth over the gaps": 9.151376146788992,
+   "Mirror the other half": 10.56671934974035
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 45.96,
+   "Bite Size": 27.864615384615384,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.637343431401106,
+   "Smooth over the gaps": 1.0467668411278108,
+   "Mirror the other half": 12.49626754255001
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 2.98,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.4847906836663,
+   "Smooth over the gaps": 2.596111356606279,
+   "Mirror the other half": 12.49503771337832
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 27.83,
+   "Bite Size": 8.06095406360424,
+   "Fill the holes only": 0.024015369836694056,
+   "Stretch a string round it": 11.387824606215414,
+   "Smooth over the gaps": 0.6917938931297662,
+   "Mirror the other half": 7.158786797502225
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 2.49,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.385801027557221,
+   "Smooth over the gaps": 2.37017310252996,
+   "Mirror the other half": 19.001325673884228
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 30.03,
+   "Bite Size": 16.731182795698924,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.089908048586672,
+   "Smooth over the gaps": 4.981595092024538,
+   "Mirror the other half": 9.458669472699633
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 57.07,
+   "Bite Size": 38.49361809680273,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.230636833046475,
+   "Smooth over the gaps": 7.18916857360793,
+   "Mirror the other half": 9.417457658663686
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 2.62,
+   "Bite Size": 2.938834023574387,
+   "Fill the holes only": 1.4554863750303237,
+   "Stretch a string round it": 6.976566674299667,
+   "Smooth over the gaps": 2.503999999999995,
+   "Mirror the other half": 15.29747011398388
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 6.25,
+   "Bite Size": 2.484725050916497,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.442489721770718,
+   "Smooth over the gaps": 0.24999999999999467,
+   "Mirror the other half": 10.90435429847414
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 71.28,
+   "Bite Size": 32.98874339535952,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.22813135716361,
+   "Smooth over the gaps": 1.3860716700473286,
+   "Mirror the other half": 12.191450933172787
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 47.29,
+   "Bite Size": 29.311658623317246,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.67664670658683,
+   "Smooth over the gaps": 3.031358885017421,
+   "Mirror the other half": 14.184397163120565
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 4.15,
+   "Bite Size": 4.150479150479151,
+   "Fill the holes only": 4.150479150479147,
+   "Stretch a string round it": 6.80950182565997,
+   "Smooth over the gaps": 4.476231447623147,
+   "Mirror the other half": 8.529351184346034
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 4.1,
+   "Bite Size": 3.411831316711053,
+   "Fill the holes only": 0.09977009499848588,
+   "Stretch a string round it": 5.352923045309765,
+   "Smooth over the gaps": 2.081251727290123,
+   "Mirror the other half": 6.091991518512474
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 21.33,
+   "Bite Size": 25.32899762117806,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.788267911863418,
+   "Smooth over the gaps": 7.5620035662181895,
+   "Mirror the other half": 14.1103524450246
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 14.98,
+   "Bite Size": 14.9182884654506,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.965292232850766,
+   "Smooth over the gaps": 7.390822979456269,
+   "Mirror the other half": 8.09629611543814
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 66.43,
+   "Bite Size": 56.415071841650274,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 34.75680499776885,
+   "Smooth over the gaps": 0.3679727427597923,
+   "Mirror the other half": 11.974714027694155
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 18.11,
+   "Bite Size": 18.40286451827796,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.999793345732584,
+   "Smooth over the gaps": 14.795008912655971,
+   "Mirror the other half": 13.212142683169848
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 20.97,
+   "Bite Size": 15.185922617446053,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.883322346736986,
+   "Smooth over the gaps": 14.034035125995414,
+   "Mirror the other half": 15.639886527859549
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 31.52,
+   "Bite Size": 16.01160903143293,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.423061140746816,
+   "Smooth over the gaps": 8.196897599268759,
+   "Mirror the other half": 11.907955835311112
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 2.84,
+   "Bite Size": 3.949885679622976,
+   "Fill the holes only": 2.836845955960443,
+   "Stretch a string round it": 6.7984243412116285,
+   "Smooth over the gaps": 3.1750511536019155,
+   "Mirror the other half": 7.6410544026920935
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 3.45,
+   "Bite Size": 3.3986994513310305,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.8616763206099325,
+   "Smooth over the gaps": 3.5065462295747474,
+   "Mirror the other half": 7.318499744108397
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 5.77,
+   "Bite Size": 5.649252001956897,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.56575222102899,
+   "Smooth over the gaps": 4.353840933413378,
+   "Mirror the other half": 9.060902367598157
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 48.88,
+   "Bite Size": 13.977646803729476,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 45.108989597876814,
+   "Smooth over the gaps": 24.1228222693605,
+   "Mirror the other half": 25.046802809886128
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 2.77,
+   "Bite Size": 14.392140051673598,
+   "Fill the holes only": 6.4672523355021605,
+   "Stretch a string round it": 35.96086010695002,
+   "Smooth over the gaps": 24.505226160432393,
+   "Mirror the other half": 21.697893264380486
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 3.4,
+   "Bite Size": 16.151036230803637,
+   "Fill the holes only": 2.180766638401499,
+   "Stretch a string round it": 28.105724056377646,
+   "Smooth over the gaps": 14.97363596847655,
+   "Mirror the other half": 12.139202437214392
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 20.86,
+   "Bite Size": 9.520651107518413,
+   "Fill the holes only": 2.8587959528825313,
+   "Stretch a string round it": 37.10594563442513,
+   "Smooth over the gaps": 22.221034376262082,
+   "Mirror the other half": 23.556743757077648
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 14.0,
+   "Bite Size": 9.260096134094738,
+   "Fill the holes only": 1.3136142263527106,
+   "Stretch a string round it": 31.503974694274163,
+   "Smooth over the gaps": 22.191430148310808,
+   "Mirror the other half": 20.62269394796109
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 18.38,
+   "Bite Size": 9.51936163966801,
+   "Fill the holes only": 2.1628406943021594,
+   "Stretch a string round it": 36.91164019687201,
+   "Smooth over the gaps": 19.008146007023242,
+   "Mirror the other half": 19.86290846776576
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 10.87,
+   "Bite Size": 8.464516429954056,
+   "Fill the holes only": 3.566251443453483,
+   "Stretch a string round it": 32.914864887962125,
+   "Smooth over the gaps": 18.04410014407718,
+   "Mirror the other half": 16.88126045615298
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 21.11,
+   "Bite Size": 13.154443530137831,
+   "Fill the holes only": 1.481892037747412,
+   "Stretch a string round it": 37.099567905833275,
+   "Smooth over the gaps": 23.814841132879916,
+   "Mirror the other half": 20.480097950342003
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 20.41,
+   "Bite Size": 4.132749938083052,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.552142893285435,
+   "Smooth over the gaps": 15.375085627669026,
+   "Mirror the other half": 19.031083964355943
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 20.11,
+   "Bite Size": 6.480510216926111,
+   "Fill the holes only": 0.7061077204080779,
+   "Stretch a string round it": 52.66628440366973,
+   "Smooth over the gaps": 31.83215328857829,
+   "Mirror the other half": 27.456915490894886
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 2.42,
+   "Bite Size": 3.4062093071071207,
+   "Fill the holes only": 0.3279615993210916,
+   "Stretch a string round it": 5.161160083439875,
+   "Smooth over the gaps": 2.7480204937121555,
+   "Mirror the other half": 3.204704468386488
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 11.9,
+   "Bite Size": 11.39756060573236,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.06358345065244,
+   "Smooth over the gaps": 6.9601319456293,
+   "Mirror the other half": 13.80640266391283
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 15.29,
+   "Bite Size": 16.32048624077675,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.285046023841854,
+   "Smooth over the gaps": 3.0827740492170075,
+   "Mirror the other half": 16.373253030654
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 4.62,
+   "Bite Size": 12.258765125659323,
+   "Fill the holes only": 2.7210182318541443,
+   "Stretch a string round it": 8.830356567154551,
+   "Smooth over the gaps": 5.454079415140811,
+   "Mirror the other half": 6.2502071983468355
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 31.22,
+   "Bite Size": 40.55553034085236,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.075511418241724,
+   "Smooth over the gaps": 15.153595999118973,
+   "Mirror the other half": 17.823844599766602
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 4.81,
+   "Bite Size": 4.340780945354903,
+   "Fill the holes only": 4.340780945354905,
+   "Stretch a string round it": 9.05868797435062,
+   "Smooth over the gaps": 5.805053964300544,
+   "Mirror the other half": 7.825788925842236
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 4.29,
+   "Bite Size": 4.291908984161913,
+   "Fill the holes only": 4.291908984161907,
+   "Stretch a string round it": 7.7587282351054165,
+   "Smooth over the gaps": 5.190416002637798,
+   "Mirror the other half": 7.322685193475031
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 7.86,
+   "Bite Size": 8.288548352424531,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.542749816823358,
+   "Smooth over the gaps": 1.4205076857057963,
+   "Mirror the other half": 7.74838596744133
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 3.3,
+   "Bite Size": 3.2965611545355435,
+   "Fill the holes only": 3.296561154535549,
+   "Stretch a string round it": 18.905056327770286,
+   "Smooth over the gaps": 8.879912245573108,
+   "Mirror the other half": 15.398170002263246
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 15.14,
+   "Bite Size": 14.231134899116165,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.308112299292482,
+   "Smooth over the gaps": 6.254209564129698,
+   "Mirror the other half": 15.886801574694386
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 27.04,
+   "Bite Size": 11.897011618970117,
+   "Fill the holes only": 4.5479036050156685,
+   "Stretch a string round it": 22.230425413041743,
+   "Smooth over the gaps": 13.98715600379582,
+   "Mirror the other half": 16.312376535257233
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 35.41,
+   "Bite Size": 8.734101748807632,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.798728573050287,
+   "Smooth over the gaps": 7.744073925271189,
+   "Mirror the other half": 15.87030195707263
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 10.67,
+   "Bite Size": 16.000409584271964,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.487561832389417,
+   "Smooth over the gaps": 15.362552102678384,
+   "Mirror the other half": 18.940337147487206
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 3.96,
+   "Bite Size": 1.7076533108017966,
+   "Fill the holes only": 0.0022620851901300476,
+   "Stretch a string round it": 22.434727681078048,
+   "Smooth over the gaps": 10.788666451404582,
+   "Mirror the other half": 14.08636840673223
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 4.86,
+   "Bite Size": 12.69206722115913,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.47699476809717,
+   "Smooth over the gaps": 9.685638131075569,
+   "Mirror the other half": 14.62660021861163
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 4.0,
+   "Bite Size": 3.385675631923406,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.955148599363703,
+   "Smooth over the gaps": 8.73801253904799,
+   "Mirror the other half": 11.433114267542932
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 51.06,
+   "Bite Size": 16.335507810162188,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.714846100161246,
+   "Smooth over the gaps": 9.710650390751141,
+   "Mirror the other half": 21.353023909985936
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 10.94,
+   "Bite Size": 4.517133956386293,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.468950677470326,
+   "Smooth over the gaps": 6.85255025447622,
+   "Mirror the other half": 11.019587268275622
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 4.78,
+   "Bite Size": 2.020367042422262,
+   "Fill the holes only": 0.8377425044091669,
+   "Stretch a string round it": 17.0263788968825,
+   "Smooth over the gaps": 8.022629677595262,
+   "Mirror the other half": 10.095441144627483
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 9.94,
+   "Bite Size": 0.37273011035014597,
+   "Fill the holes only": 0.0036858206479695177,
+   "Stretch a string round it": 14.676143600710766,
+   "Smooth over the gaps": 7.935592242564093,
+   "Mirror the other half": 9.019265916598195
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 19.82,
+   "Bite Size": 3.3216349392038,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 38.20847163847696,
+   "Smooth over the gaps": 17.53749395258829,
+   "Mirror the other half": 10.963108063989557
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 17.42,
+   "Bite Size": 12.95728813559322,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.1749090258307,
+   "Smooth over the gaps": 13.628351923361548,
+   "Mirror the other half": 11.907343113172598
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 3.38,
+   "Bite Size": 4.717864024222406,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.297187386888666,
+   "Smooth over the gaps": 15.344639953045325,
+   "Mirror the other half": 9.818939689983065
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 37.37,
+   "Bite Size": 17.582607942488416,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 44.58120189087662,
+   "Smooth over the gaps": 26.76065371885984,
+   "Mirror the other half": 23.75909728249983
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 2.31,
+   "Bite Size": 3.221234204720198,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.536382576863918,
+   "Smooth over the gaps": 16.659757726498093,
+   "Mirror the other half": 12.06473404126066
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 48.7,
+   "Bite Size": 14.035048454600389,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 34.743459055385664,
+   "Smooth over the gaps": 22.59481681512232,
+   "Mirror the other half": 22.6711763403193
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 3.4,
+   "Bite Size": 1.1017158824642344,
+   "Fill the holes only": 0.17187936125515613,
+   "Stretch a string round it": 27.075463598901095,
+   "Smooth over the gaps": 13.675224532831976,
+   "Mirror the other half": 20.221183873770222
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 37.88,
+   "Bite Size": 53.527484401687055,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.416005519144537,
+   "Smooth over the gaps": 12.4661469019286,
+   "Mirror the other half": 18.07610181728805
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 18.22,
+   "Bite Size": 21.268965087087366,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.254293965648277,
+   "Smooth over the gaps": 5.988046250954248,
+   "Mirror the other half": 12.427154155681974
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 21.28,
+   "Bite Size": 24.580655992918086,
+   "Fill the holes only": 0.004047272138574254,
+   "Stretch a string round it": 31.004342423100017,
+   "Smooth over the gaps": 10.574225889932498,
+   "Mirror the other half": 11.582299998210676
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 22.76,
+   "Bite Size": 28.57504589479015,
+   "Fill the holes only": 1.5724161995943509,
+   "Stretch a string round it": 28.323222056347873,
+   "Smooth over the gaps": 13.891591780665102,
+   "Mirror the other half": 16.055353024328546
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 25.68,
+   "Bite Size": 33.60794399592898,
+   "Fill the holes only": 1.7643467643467692,
+   "Stretch a string round it": 27.50060074492371,
+   "Smooth over the gaps": 14.359465644792168,
+   "Mirror the other half": 14.283431290729265
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 27.19,
+   "Bite Size": 12.237070531713028,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.341529554032757,
+   "Smooth over the gaps": 2.662039628344337,
+   "Mirror the other half": 7.8332026032943975
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 42.9,
+   "Bite Size": 20.545401435486564,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.93379448406528,
+   "Smooth over the gaps": 17.049316023351047,
+   "Mirror the other half": 19.20351353645082
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 2.08,
+   "Bite Size": 11.132789894012797,
+   "Fill the holes only": 2.0823844486144716,
+   "Stretch a string round it": 7.137550322235087,
+   "Smooth over the gaps": 2.9417607223476305,
+   "Mirror the other half": 4.953401595133256
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 15.95,
+   "Bite Size": 8.94953750343438,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.660985680400593,
+   "Smooth over the gaps": 5.654038870331002,
+   "Mirror the other half": 5.316190476190474
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 26.1,
+   "Bite Size": 29.48875255623722,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 28.88522223368052,
+   "Smooth over the gaps": 17.683571501654104,
+   "Mirror the other half": 17.999592308214986
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 32.11,
+   "Bite Size": 19.23426808527469,
+   "Fill the holes only": 3.1148435461295754,
+   "Stretch a string round it": 30.668024785671843,
+   "Smooth over the gaps": 16.787220603516783,
+   "Mirror the other half": 20.070456991877872
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 61.19,
+   "Bite Size": 30.945632568925536,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.107334525939182,
+   "Smooth over the gaps": 2.2016786279041467,
+   "Mirror the other half": 10.337905654064905
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 19.45,
+   "Bite Size": 17.763192438960356,
+   "Fill the holes only": 1.2297408084757544,
+   "Stretch a string round it": 22.782625844303105,
+   "Smooth over the gaps": 4.905889496053428,
+   "Mirror the other half": 10.456806357555315
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 14.3,
+   "Bite Size": 10.576867774774257,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.39701855795558,
+   "Smooth over the gaps": 1.9610315908947573,
+   "Mirror the other half": 8.05440567711413
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 2.99,
+   "Bite Size": 3.4292035398230087,
+   "Fill the holes only": 1.239486498450637,
+   "Stretch a string round it": 6.531049250535337,
+   "Smooth over the gaps": 1.9819380034171385,
+   "Mirror the other half": 11.47996296786139
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 4.14,
+   "Bite Size": 4.852255054432348,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.243763435484674,
+   "Smooth over the gaps": 1.7136125093713206,
+   "Mirror the other half": 10.725229826353422
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 20.09,
+   "Bite Size": 9.383848680484766,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.278919932056459,
+   "Smooth over the gaps": 2.8062928992285685,
+   "Mirror the other half": 7.748630729316808
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 6.01,
+   "Bite Size": 4.51432785503582,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.374062593740629,
+   "Smooth over the gaps": 5.421058123760824,
+   "Mirror the other half": 10.182340699633341
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 81.64,
+   "Bite Size": 16.187204808930872,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.916433340512604,
+   "Smooth over the gaps": 8.592835401545306,
+   "Mirror the other half": 14.908456843940709
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 16.24,
+   "Bite Size": 16.388795464373228,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.494818652849744,
+   "Smooth over the gaps": 6.816599732262385,
+   "Mirror the other half": 15.8551327305256
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 38.47,
+   "Bite Size": 37.14976322020521,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.324938840120877,
+   "Smooth over the gaps": 3.411416875142137,
+   "Mirror the other half": 7.827533820444188
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 74.46,
+   "Bite Size": 37.334448626794924,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.46841319847455,
+   "Smooth over the gaps": 1.5765272607838887,
+   "Mirror the other half": 17.492657856093984
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 73.13,
+   "Bite Size": 37.580494248445156,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 35.5515144626925,
+   "Smooth over the gaps": 5.719511181311832,
+   "Mirror the other half": 13.152352873607231
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 5.55,
+   "Bite Size": 16.520585182093512,
+   "Fill the holes only": 5.553873908779405,
+   "Stretch a string round it": 13.295170344022678,
+   "Smooth over the gaps": 7.58805340662726,
+   "Mirror the other half": 8.579063335052272
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 21.26,
+   "Bite Size": 18.65018474644931,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.628945123684954,
+   "Smooth over the gaps": 2.5211814544598754,
+   "Mirror the other half": 10.850731812311665
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 4.28,
+   "Bite Size": 4.282253341142644,
+   "Fill the holes only": 4.2822533411426384,
+   "Stretch a string round it": 14.849550605705353,
+   "Smooth over the gaps": 7.983773961559137,
+   "Mirror the other half": 9.061361796843382
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 6.62,
+   "Bite Size": 7.380579483163665,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.931764526692561,
+   "Smooth over the gaps": 7.9252102592618385,
+   "Mirror the other half": 11.16922829323248
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 3.38,
+   "Bite Size": 4.255725190839694,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.248111304823441,
+   "Smooth over the gaps": 5.873597578516843,
+   "Mirror the other half": 9.415361652442911
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 4.56,
+   "Bite Size": 6.343534182348096,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.013027650274553,
+   "Smooth over the gaps": 4.665531563604464,
+   "Mirror the other half": 5.805210032626428
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 2.85,
+   "Bite Size": 5.839377693682329,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.932164119401129,
+   "Smooth over the gaps": 2.8449640990043212,
+   "Mirror the other half": 4.374793163451585
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 21.83,
+   "Bite Size": 18.279947459456647,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.72985367468028,
+   "Smooth over the gaps": 16.64964384724562,
+   "Mirror the other half": 17.26639543916473
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 25.75,
+   "Bite Size": 9.749712591935953,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.299358662579596,
+   "Smooth over the gaps": 3.509655254116806,
+   "Mirror the other half": 12.37964606530041
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 45.85,
+   "Bite Size": 18.197074441438733,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.99404221648165,
+   "Smooth over the gaps": 14.458210010738892,
+   "Mirror the other half": 17.10072088536907
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 61.96,
+   "Bite Size": 26.10671843189243,
+   "Fill the holes only": 0.8134731490308189,
+   "Stretch a string round it": 33.558961260110685,
+   "Smooth over the gaps": 13.8472578730921,
+   "Mirror the other half": 22.880790611488578
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 3.88,
+   "Bite Size": 6.269733874605323,
+   "Fill the holes only": 3.876399296882227,
+   "Stretch a string round it": 10.021031795125568,
+   "Smooth over the gaps": 5.43246476309357,
+   "Mirror the other half": 6.547940277028241
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 28.94,
+   "Bite Size": 17.663131775618112,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.97269805858763,
+   "Smooth over the gaps": 20.526053175564908,
+   "Mirror the other half": 17.929805965315193
+  }
+ ]
+}

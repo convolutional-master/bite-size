@@ -1,0 +1,2377 @@
+{
+ "leaves": 257,
+ "new_species_leaves": 257,
+ "not_found": 0,
+ "methods": {
+  "Bite Size": {
+   "typical": 3.19,
+   "average": 10.89,
+   "lean": -6.44,
+   "within_5": 57.59,
+   "new_typical": 3.19,
+   "new_average": 10.89,
+   "average_0_10": 4.15,
+   "average_10_25": 4.09,
+   "average_25_100": 25.07
+  },
+  "Fill the holes only": {
+   "typical": 11.54,
+   "average": 21.74,
+   "lean": -21.74,
+   "within_5": 31.13,
+   "new_typical": 11.54,
+   "new_average": 21.74,
+   "average_0_10": 3.48,
+   "average_10_25": 13.92,
+   "average_25_100": 51.72
+  },
+  "Stretch a string round it": {
+   "typical": 6.76,
+   "average": 13.92,
+   "lean": -5.08,
+   "within_5": 41.63,
+   "new_typical": 6.76,
+   "new_average": 13.92,
+   "average_0_10": 6.93,
+   "average_10_25": 7.47,
+   "average_25_100": 28.16
+  },
+  "Smooth over the gaps": {
+   "typical": 4.86,
+   "average": 16.2,
+   "lean": -14.69,
+   "within_5": 50.97,
+   "new_typical": 4.86,
+   "new_average": 16.2,
+   "average_0_10": 1.97,
+   "average_10_25": 6.65,
+   "average_25_100": 42.31
+  },
+  "Mirror the other half": {
+   "typical": 5.39,
+   "average": 14.56,
+   "lean": -10.75,
+   "within_5": 48.25,
+   "new_typical": 5.39,
+   "new_average": 14.56,
+   "average_0_10": 4.04,
+   "average_10_25": 4.52,
+   "average_25_100": 36.24
+  }
+ },
+ "rows": [
+  {
+   "kind": "100.",
+   "true": 10.39,
+   "Bite Size": 10.826106428891332,
+   "Fill the holes only": 0.6231283462899695,
+   "Stretch a string round it": 37.76367511247928,
+   "Smooth over the gaps": 18.984501189845016,
+   "Mirror the other half": 13.954584741101595
+  },
+  {
+   "kind": "100.",
+   "true": 17.06,
+   "Bite Size": 7.635556085491996,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 33.972255369928405,
+   "Smooth over the gaps": 6.668775132155602,
+   "Mirror the other half": 17.2738316135147
+  },
+  {
+   "kind": "100.",
+   "true": 9.18,
+   "Bite Size": 4.00295057782149,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.710593005575266,
+   "Smooth over the gaps": 7.450515586108808,
+   "Mirror the other half": 9.70338248048569
+  },
+  {
+   "kind": "100.",
+   "true": 8.11,
+   "Bite Size": 2.608739088627196,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.313834403749354,
+   "Smooth over the gaps": 12.733864470503987,
+   "Mirror the other half": 16.048053737512912
+  },
+  {
+   "kind": "100.",
+   "true": 3.41,
+   "Bite Size": 12.591370233931041,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.382604776926545,
+   "Smooth over the gaps": 12.251802421895054,
+   "Mirror the other half": 10.969070700614324
+  },
+  {
+   "kind": "100.",
+   "true": 2.07,
+   "Bite Size": 3.068249007517527,
+   "Fill the holes only": 2.068376980105602,
+   "Stretch a string round it": 28.470474572837702,
+   "Smooth over the gaps": 10.174648989775449,
+   "Mirror the other half": 7.489998891564809
+  },
+  {
+   "kind": "100.",
+   "true": 28.65,
+   "Bite Size": 23.132114210936003,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 26.034237578836528,
+   "Smooth over the gaps": 13.751550593655859,
+   "Mirror the other half": 19.14994601136728
+  },
+  {
+   "kind": "100.",
+   "true": 2.61,
+   "Bite Size": 2.6103630565825857,
+   "Fill the holes only": 2.6103630565825875,
+   "Stretch a string round it": 23.66222679864479,
+   "Smooth over the gaps": 8.590207620714342,
+   "Mirror the other half": 12.071736011477762
+  },
+  {
+   "kind": "110.",
+   "true": 32.28,
+   "Bite Size": 8.764696276943175,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 47.96022912494761,
+   "Smooth over the gaps": 17.439970446989285,
+   "Mirror the other half": 22.127563197965117
+  },
+  {
+   "kind": "110.",
+   "true": 63.43,
+   "Bite Size": 4.9504950495049505,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 39.47609886044102,
+   "Smooth over the gaps": 16.545588115255892,
+   "Mirror the other half": 23.83222826491842
+  },
+  {
+   "kind": "110.",
+   "true": 6.44,
+   "Bite Size": 4.445604987433495,
+   "Fill the holes only": 0.5418811258896872,
+   "Stretch a string round it": 45.86573222260233,
+   "Smooth over the gaps": 20.191377124708644,
+   "Mirror the other half": 18.97427381298349
+  },
+  {
+   "kind": "110.",
+   "true": 12.95,
+   "Bite Size": 6.150930392832529,
+   "Fill the holes only": 1.2769393000724993,
+   "Stretch a string round it": 37.47182334279513,
+   "Smooth over the gaps": 21.179473012615603,
+   "Mirror the other half": 15.005319526207527
+  },
+  {
+   "kind": "110.",
+   "true": 74.17,
+   "Bite Size": 20.12656914617699,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.56842566236041,
+   "Smooth over the gaps": 16.71804856941965,
+   "Mirror the other half": 20.411433297152016
+  },
+  {
+   "kind": "110.",
+   "true": 26.79,
+   "Bite Size": 3.3173706614276357,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 48.688512126511064,
+   "Smooth over the gaps": 17.413117963778756,
+   "Mirror the other half": 22.01165458837513
+  },
+  {
+   "kind": "110.",
+   "true": 19.73,
+   "Bite Size": 9.613096380455225,
+   "Fill the holes only": 4.71402270014365,
+   "Stretch a string round it": 50.708544396533675,
+   "Smooth over the gaps": 23.17091075186375,
+   "Mirror the other half": 20.17998779743746
+  },
+  {
+   "kind": "110.",
+   "true": 2.61,
+   "Bite Size": 4.879930066334139,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 53.88833955146368,
+   "Smooth over the gaps": 28.276379051853382,
+   "Mirror the other half": 16.557904549965418
+  },
+  {
+   "kind": "130.",
+   "true": 75.72,
+   "Bite Size": 50.38584963325184,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.595064966026946,
+   "Smooth over the gaps": 3.449557653706048,
+   "Mirror the other half": 16.239922605611092
+  },
+  {
+   "kind": "130.",
+   "true": 14.99,
+   "Bite Size": 14.688945911543046,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.152948101638376,
+   "Smooth over the gaps": 3.027031992834339,
+   "Mirror the other half": 6.817178672316382
+  },
+  {
+   "kind": "130.",
+   "true": 29.4,
+   "Bite Size": 26.21267217630854,
+   "Fill the holes only": 7.372876666851102,
+   "Stretch a string round it": 21.828157833294416,
+   "Smooth over the gaps": 13.467900341155792,
+   "Mirror the other half": 15.775306902797348
+  },
+  {
+   "kind": "130.",
+   "true": 20.79,
+   "Bite Size": 19.126460439493915,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.20367936925098,
+   "Smooth over the gaps": 15.44620253164557,
+   "Mirror the other half": 14.186151079136689
+  },
+  {
+   "kind": "130.",
+   "true": 6.9,
+   "Bite Size": 6.82657277684051,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.481558647716844,
+   "Smooth over the gaps": 2.043596730245234,
+   "Mirror the other half": 4.431459096152879
+  },
+  {
+   "kind": "130.",
+   "true": 52.81,
+   "Bite Size": 17.176085558997137,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.957624175060783,
+   "Smooth over the gaps": 2.5376521559727694,
+   "Mirror the other half": 12.426620527714272
+  },
+  {
+   "kind": "130.",
+   "true": 14.11,
+   "Bite Size": 12.084081271625172,
+   "Fill the holes only": 0.9206051366248413,
+   "Stretch a string round it": 13.253073901994505,
+   "Smooth over the gaps": 9.627212921859119,
+   "Mirror the other half": 12.755905511811028
+  },
+  {
+   "kind": "130.",
+   "true": 11.28,
+   "Bite Size": 11.168316831683168,
+   "Fill the holes only": 0.7165186599164541,
+   "Stretch a string round it": 14.702666730047065,
+   "Smooth over the gaps": 12.241404607032813,
+   "Mirror the other half": 10.810676474973901
+  },
+  {
+   "kind": "140.",
+   "true": 58.21,
+   "Bite Size": 22.5717528782228,
+   "Fill the holes only": 3.5840484603735456,
+   "Stretch a string round it": 20.31484674862324,
+   "Smooth over the gaps": 13.551190368425814,
+   "Mirror the other half": 16.954114612017733
+  },
+  {
+   "kind": "140.",
+   "true": 8.76,
+   "Bite Size": 8.727267137081277,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.971079286436726,
+   "Smooth over the gaps": 9.678400827577816,
+   "Mirror the other half": 12.084462410969454
+  },
+  {
+   "kind": "140.",
+   "true": 8.04,
+   "Bite Size": 8.035372775814324,
+   "Fill the holes only": 8.03537277581432,
+   "Stretch a string round it": 11.783439490445858,
+   "Smooth over the gaps": 8.853945532844055,
+   "Mirror the other half": 12.447745976258107
+  },
+  {
+   "kind": "140.",
+   "true": 41.71,
+   "Bite Size": 26.510668120230495,
+   "Fill the holes only": 1.461759331767165,
+   "Stretch a string round it": 29.759601071747543,
+   "Smooth over the gaps": 20.224006762468306,
+   "Mirror the other half": 18.98793939654062
+  },
+  {
+   "kind": "140.",
+   "true": 33.62,
+   "Bite Size": 30.951391773992523,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 31.120887528691664,
+   "Smooth over the gaps": 15.262280615746636,
+   "Mirror the other half": 18.995219795669694
+  },
+  {
+   "kind": "140.",
+   "true": 6.27,
+   "Bite Size": 6.350959547148971,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.701801615241246,
+   "Smooth over the gaps": 5.717462817958574,
+   "Mirror the other half": 10.433111300214204
+  },
+  {
+   "kind": "140.",
+   "true": 4.95,
+   "Bite Size": 5.104278295276564,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.254441974491169,
+   "Smooth over the gaps": 3.989925105502823,
+   "Mirror the other half": 6.652503202997028
+  },
+  {
+   "kind": "140.",
+   "true": 2.22,
+   "Bite Size": 6.225764098806144,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.282994110646611,
+   "Smooth over the gaps": 3.1487992936093723,
+   "Mirror the other half": 4.2792582203521885
+  },
+  {
+   "kind": "150.",
+   "true": 7.41,
+   "Bite Size": 8.905811623246493,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.3078137332281,
+   "Smooth over the gaps": 3.6050555602680445,
+   "Mirror the other half": 9.88581095369
+  },
+  {
+   "kind": "150.",
+   "true": 74.05,
+   "Bite Size": 22.31190983856229,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 28.567427531158096,
+   "Smooth over the gaps": 14.734642707898038,
+   "Mirror the other half": 15.929130613926656
+  },
+  {
+   "kind": "150.",
+   "true": 7.56,
+   "Bite Size": 8.257944792391557,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.65063507204177,
+   "Smooth over the gaps": 4.790563312469908,
+   "Mirror the other half": 11.617917266722944
+  },
+  {
+   "kind": "150.",
+   "true": 3.55,
+   "Bite Size": 3.641612641815235,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.499569971741003,
+   "Smooth over the gaps": 4.701079470032809,
+   "Mirror the other half": 8.707022721274505
+  },
+  {
+   "kind": "150.",
+   "true": 2.73,
+   "Bite Size": 2.727881452152901,
+   "Fill the holes only": 2.7278814521529027,
+   "Stretch a string round it": 5.391324045758294,
+   "Smooth over the gaps": 3.600692440854014,
+   "Mirror the other half": 7.108899329978591
+  },
+  {
+   "kind": "150.",
+   "true": 7.98,
+   "Bite Size": 10.10562909479877,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.028321009506952,
+   "Smooth over the gaps": 1.2803946904733965,
+   "Mirror the other half": 3.463327781287695
+  },
+  {
+   "kind": "150.",
+   "true": 69.62,
+   "Bite Size": 4.8088235294117645,
+   "Fill the holes only": 0.6065259117082555,
+   "Stretch a string round it": 33.89501633986928,
+   "Smooth over the gaps": 11.763904034896399,
+   "Mirror the other half": 18.052918090897585
+  },
+  {
+   "kind": "150.",
+   "true": 34.01,
+   "Bite Size": 16.156701288169426,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.3552566720653445,
+   "Smooth over the gaps": 2.272231513124412,
+   "Mirror the other half": 5.528220988261756
+  },
+  {
+   "kind": "160.",
+   "true": 86.35,
+   "Bite Size": 43.27780213356715,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.650348400929072,
+   "Smooth over the gaps": 2.5483304042179244,
+   "Mirror the other half": 11.944192377495465
+  },
+  {
+   "kind": "160.",
+   "true": 9.34,
+   "Bite Size": 1.4788418708240534,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 49.20190165591052,
+   "Smooth over the gaps": 11.513842214754366,
+   "Mirror the other half": 13.890835474577589
+  },
+  {
+   "kind": "160.",
+   "true": 67.95,
+   "Bite Size": 54.54261704681873,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 43.47177022064312,
+   "Smooth over the gaps": 3.8738830219333886,
+   "Mirror the other half": 21.774160228070905
+  },
+  {
+   "kind": "160.",
+   "true": 2.35,
+   "Bite Size": 2.3489414309998455,
+   "Fill the holes only": 2.34894143099984,
+   "Stretch a string round it": 44.861987725778775,
+   "Smooth over the gaps": 15.224196529723933,
+   "Mirror the other half": 12.423967107593281
+  },
+  {
+   "kind": "160.",
+   "true": 14.19,
+   "Bite Size": 12.712813825781925,
+   "Fill the holes only": 0.033653745030814974,
+   "Stretch a string round it": 45.282584418425266,
+   "Smooth over the gaps": 14.105761584616495,
+   "Mirror the other half": 18.48415203073546
+  },
+  {
+   "kind": "160.",
+   "true": 11.64,
+   "Bite Size": 59.457832346905896,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.24338271572013,
+   "Smooth over the gaps": 10.193463561232152,
+   "Mirror the other half": 20.72258791928504
+  },
+  {
+   "kind": "160.",
+   "true": 13.07,
+   "Bite Size": 3.034154090548054,
+   "Fill the holes only": 3.034154090548058,
+   "Stretch a string round it": 49.811475891231574,
+   "Smooth over the gaps": 17.029787564565613,
+   "Mirror the other half": 21.19658434923738
+  },
+  {
+   "kind": "160.",
+   "true": 50.79,
+   "Bite Size": 11.186391286926748,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 50.217449006676596,
+   "Smooth over the gaps": 15.460628965708544,
+   "Mirror the other half": 26.767585751186395
+  },
+  {
+   "kind": "170.",
+   "true": 22.98,
+   "Bite Size": 34.893826526243686,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.728309442992845,
+   "Smooth over the gaps": 19.776857542267823,
+   "Mirror the other half": 19.607221208997437
+  },
+  {
+   "kind": "170.",
+   "true": 6.5,
+   "Bite Size": 16.667450722115067,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.94135359243989,
+   "Smooth over the gaps": 8.883287896713131,
+   "Mirror the other half": 13.306905496011357
+  },
+  {
+   "kind": "170.",
+   "true": 14.54,
+   "Bite Size": 15.009285405377904,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.17901640832445,
+   "Smooth over the gaps": 11.968064082632868,
+   "Mirror the other half": 13.947558211415622
+  },
+  {
+   "kind": "170.",
+   "true": 33.21,
+   "Bite Size": 16.337272480304264,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.008017247187222,
+   "Smooth over the gaps": 7.605475342208889,
+   "Mirror the other half": 12.640947450535423
+  },
+  {
+   "kind": "170.",
+   "true": 2.04,
+   "Bite Size": 7.030527289546716,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.829059274167374,
+   "Smooth over the gaps": 3.6253069816395755,
+   "Mirror the other half": 7.892972103004292
+  },
+  {
+   "kind": "170.",
+   "true": 2.78,
+   "Bite Size": 6.168759638686936,
+   "Fill the holes only": 2.7847523396484775,
+   "Stretch a string round it": 13.16862512510657,
+   "Smooth over the gaps": 6.8108129612316715,
+   "Mirror the other half": 10.202790768994863
+  },
+  {
+   "kind": "170.",
+   "true": 11.54,
+   "Bite Size": 9.782321741426069,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.387166040384855,
+   "Smooth over the gaps": 11.433889360098014,
+   "Mirror the other half": 15.854859649908226
+  },
+  {
+   "kind": "170.",
+   "true": 55.26,
+   "Bite Size": 14.002624078179432,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 28.5628382441371,
+   "Smooth over the gaps": 2.936220190981975,
+   "Mirror the other half": 16.901285302089708
+  },
+  {
+   "kind": "180.",
+   "true": 48.79,
+   "Bite Size": 29.066339434027206,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 48.02175629441179,
+   "Smooth over the gaps": 5.063291139240511,
+   "Mirror the other half": 24.87876002408951
+  },
+  {
+   "kind": "180.",
+   "true": 2.66,
+   "Bite Size": 22.049529934570465,
+   "Fill the holes only": 2.6593668085739264,
+   "Stretch a string round it": 6.906391679260382,
+   "Smooth over the gaps": 3.8427634841055602,
+   "Mirror the other half": 5.3566264189140345
+  },
+  {
+   "kind": "180.",
+   "true": 30.87,
+   "Bite Size": 17.87290844583914,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.6887706709555,
+   "Smooth over the gaps": 22.956347898679674,
+   "Mirror the other half": 19.56536697247706
+  },
+  {
+   "kind": "180.",
+   "true": 4.84,
+   "Bite Size": 18.93390363973852,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.367012590682357,
+   "Smooth over the gaps": 5.771052804382704,
+   "Mirror the other half": 6.667595818815331
+  },
+  {
+   "kind": "180.",
+   "true": 3.09,
+   "Bite Size": 15.785247026149806,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.866076439809534,
+   "Smooth over the gaps": 3.8435088255520777,
+   "Mirror the other half": 5.662746567961396
+  },
+  {
+   "kind": "180.",
+   "true": 3.01,
+   "Bite Size": 15.722849718269998,
+   "Fill the holes only": 0.008140339452156198,
+   "Stretch a string round it": 8.108360841227247,
+   "Smooth over the gaps": 4.829790324923733,
+   "Mirror the other half": 6.4577542550355975
+  },
+  {
+   "kind": "180.",
+   "true": 5.71,
+   "Bite Size": 18.845743357647834,
+   "Fill the holes only": 5.715857285364012,
+   "Stretch a string round it": 9.224568930696798,
+   "Smooth over the gaps": 6.886900158361875,
+   "Mirror the other half": 8.183683474660908
+  },
+  {
+   "kind": "180.",
+   "true": 11.39,
+   "Bite Size": 17.800816146465202,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.599188350441628,
+   "Smooth over the gaps": 12.011412268188304,
+   "Mirror the other half": 12.443830949513934
+  },
+  {
+   "kind": "190.",
+   "true": 2.59,
+   "Bite Size": 2.399595857539783,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.677966101694915,
+   "Smooth over the gaps": 4.123864820604439,
+   "Mirror the other half": 10.786848910232727
+  },
+  {
+   "kind": "190.",
+   "true": 6.35,
+   "Bite Size": 4.711793704967766,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.414902624894163,
+   "Smooth over the gaps": 6.454465075154725,
+   "Mirror the other half": 9.11885709118857
+  },
+  {
+   "kind": "190.",
+   "true": 75.9,
+   "Bite Size": 23.494649417026036,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.50932616366997,
+   "Smooth over the gaps": 7.026397515527949,
+   "Mirror the other half": 16.346489696122944
+  },
+  {
+   "kind": "190.",
+   "true": 62.17,
+   "Bite Size": 35.73913043478261,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.119697850087153,
+   "Smooth over the gaps": 9.250920998772006,
+   "Mirror the other half": 11.953931691818909
+  },
+  {
+   "kind": "190.",
+   "true": 11.36,
+   "Bite Size": 6.2591880583512385,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.33930135253479,
+   "Smooth over the gaps": 13.148933941013151,
+   "Mirror the other half": 14.102896222993632
+  },
+  {
+   "kind": "190.",
+   "true": 2.37,
+   "Bite Size": 2.5266244125382658,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.028173398708075,
+   "Smooth over the gaps": 3.849098332766243,
+   "Mirror the other half": 10.908374384236453
+  },
+  {
+   "kind": "190.",
+   "true": 23.4,
+   "Bite Size": 18.00520381613183,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.486055387024171,
+   "Smooth over the gaps": 3.04086969898979,
+   "Mirror the other half": 7.2773636720282475
+  },
+  {
+   "kind": "190.",
+   "true": 2.58,
+   "Bite Size": 2.5379989582840095,
+   "Fill the holes only": 2.5379989582840046,
+   "Stretch a string round it": 10.364499412097727,
+   "Smooth over the gaps": 4.6597804437444985,
+   "Mirror the other half": 8.811802232854859
+  },
+  {
+   "kind": "3.",
+   "true": 16.85,
+   "Bite Size": 14.797948324624898,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.644501793075712,
+   "Smooth over the gaps": 1.2701821952303405,
+   "Mirror the other half": 4.557170473258399
+  },
+  {
+   "kind": "3.",
+   "true": 29.03,
+   "Bite Size": 30.986203074410057,
+   "Fill the holes only": 8.76313506218066,
+   "Stretch a string round it": 22.972994970130056,
+   "Smooth over the gaps": 10.48728813559322,
+   "Mirror the other half": 21.96827281422117
+  },
+  {
+   "kind": "3.",
+   "true": 3.36,
+   "Bite Size": 3.3633553296474643,
+   "Fill the holes only": 3.363355329647466,
+   "Stretch a string round it": 4.7129856236352685,
+   "Smooth over the gaps": 4.003956712385392,
+   "Mirror the other half": 5.44325519167006
+  },
+  {
+   "kind": "3.",
+   "true": 14.67,
+   "Bite Size": 16.483922631514105,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.358506457046605,
+   "Smooth over the gaps": 6.6639129836155835,
+   "Mirror the other half": 14.791486271333198
+  },
+  {
+   "kind": "3.",
+   "true": 5.53,
+   "Bite Size": 5.73717382340814,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.019497298567067,
+   "Smooth over the gaps": 3.666024560558634,
+   "Mirror the other half": 7.824784724822164
+  },
+  {
+   "kind": "3.",
+   "true": 4.55,
+   "Bite Size": 4.5507500683187825,
+   "Fill the holes only": 4.550750068318788,
+   "Stretch a string round it": 6.31723086479008,
+   "Smooth over the gaps": 5.280961420435892,
+   "Mirror the other half": 6.920347279689187
+  },
+  {
+   "kind": "3.",
+   "true": 3.09,
+   "Bite Size": 2.6992929432968253,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.090138843336611,
+   "Smooth over the gaps": 1.9050680680960497,
+   "Mirror the other half": 4.903661147394378
+  },
+  {
+   "kind": "3.",
+   "true": 13.55,
+   "Bite Size": 13.60611842421716,
+   "Fill the holes only": 6.081363731436939,
+   "Stretch a string round it": 14.90635166292915,
+   "Smooth over the gaps": 13.992242493894558,
+   "Mirror the other half": 12.995107458300371
+  },
+  {
+   "kind": "3.",
+   "true": 28.2,
+   "Bite Size": 27.67251695253291,
+   "Fill the holes only": 1.6637613790431938,
+   "Stretch a string round it": 26.98812160257701,
+   "Smooth over the gaps": 14.42897593204342,
+   "Mirror the other half": 20.240358180818475
+  },
+  {
+   "kind": "3.",
+   "true": 28.02,
+   "Bite Size": 16.791011870116584,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.878123328493926,
+   "Smooth over the gaps": 4.744886627496115,
+   "Mirror the other half": 7.14285714285714
+  },
+  {
+   "kind": "3.",
+   "true": 3.79,
+   "Bite Size": 3.7898434166037487,
+   "Fill the holes only": 3.7898434166037442,
+   "Stretch a string round it": 5.3786178953655455,
+   "Smooth over the gaps": 4.524798436354748,
+   "Mirror the other half": 5.742265388821
+  },
+  {
+   "kind": "3.",
+   "true": 15.96,
+   "Bite Size": 16.532568821480318,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.970254523152406,
+   "Smooth over the gaps": 13.558726814162114,
+   "Mirror the other half": 14.331366376105425
+  },
+  {
+   "kind": "3.",
+   "true": 5.28,
+   "Bite Size": 5.275390900126778,
+   "Fill the holes only": 5.275390900126775,
+   "Stretch a string round it": 6.958242244790657,
+   "Smooth over the gaps": 5.919469472270411,
+   "Mirror the other half": 7.62161196818375
+  },
+  {
+   "kind": "3.",
+   "true": 10.73,
+   "Bite Size": 10.58123120358436,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.84061237765306,
+   "Smooth over the gaps": 10.932461141084227,
+   "Mirror the other half": 10.511202223553074
+  },
+  {
+   "kind": "3.",
+   "true": 3.22,
+   "Bite Size": 3.6711816907986923,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.307621671258033,
+   "Smooth over the gaps": 3.8448388400211364,
+   "Mirror the other half": 4.621550793895479
+  },
+  {
+   "kind": "3.",
+   "true": 3.53,
+   "Bite Size": 3.7656493151453128,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.744525547445255,
+   "Smooth over the gaps": 3.1737971308873902,
+   "Mirror the other half": 5.288647276339753
+  },
+  {
+   "kind": "3.",
+   "true": 2.31,
+   "Bite Size": 2.188517545664726,
+   "Fill the holes only": 0.8101638740563466,
+   "Stretch a string round it": 3.5751363348886067,
+   "Smooth over the gaps": 2.901946647440523,
+   "Mirror the other half": 4.990064551023532
+  },
+  {
+   "kind": "3.",
+   "true": 12.92,
+   "Bite Size": 12.474316755326635,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.677084649621605,
+   "Smooth over the gaps": 2.4116991730868786,
+   "Mirror the other half": 14.219905108683662
+  },
+  {
+   "kind": "3.",
+   "true": 7.44,
+   "Bite Size": 7.3307860888322836,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.501382154348125,
+   "Smooth over the gaps": 7.704614540717203,
+   "Mirror the other half": 5.878239791161666
+  },
+  {
+   "kind": "3.",
+   "true": 13.25,
+   "Bite Size": 13.35968875502008,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.393774994574827,
+   "Smooth over the gaps": 13.408592035120726,
+   "Mirror the other half": 13.661731830475087
+  },
+  {
+   "kind": "3.",
+   "true": 9.95,
+   "Bite Size": 9.946649237737685,
+   "Fill the holes only": 9.946649237737681,
+   "Stretch a string round it": 11.683684877394352,
+   "Smooth over the gaps": 10.708041958041958,
+   "Mirror the other half": 12.68716104692289
+  },
+  {
+   "kind": "3.",
+   "true": 41.44,
+   "Bite Size": 17.75723885428527,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.294540837917896,
+   "Smooth over the gaps": 1.3100085726532318,
+   "Mirror the other half": 7.285951577993655
+  },
+  {
+   "kind": "3.",
+   "true": 19.89,
+   "Bite Size": 19.360719851795217,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.856060718142952,
+   "Smooth over the gaps": 14.930512470529845,
+   "Mirror the other half": 15.836479145566706
+  },
+  {
+   "kind": "3.",
+   "true": 4.73,
+   "Bite Size": 6.877421918987845,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.903515670755177,
+   "Smooth over the gaps": 4.354259860867793,
+   "Mirror the other half": 6.611419271265817
+  },
+  {
+   "kind": "3.",
+   "true": 31.53,
+   "Bite Size": 19.238480274385697,
+   "Fill the holes only": 0.9932765940159682,
+   "Stretch a string round it": 14.287723987549894,
+   "Smooth over the gaps": 9.636633296255104,
+   "Mirror the other half": 10.42543416337407
+  },
+  {
+   "kind": "3.",
+   "true": 3.48,
+   "Bite Size": 3.2867083714064806,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.0434086486038865,
+   "Smooth over the gaps": 4.130377224397652,
+   "Mirror the other half": 6.436828505371961
+  },
+  {
+   "kind": "3.",
+   "true": 6.13,
+   "Bite Size": 5.708802339573211,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.743550766754592,
+   "Smooth over the gaps": 6.502038966923429,
+   "Mirror the other half": 8.904291011831189
+  },
+  {
+   "kind": "3.",
+   "true": 2.54,
+   "Bite Size": 2.4993267590823405,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 3.750870308247356,
+   "Smooth over the gaps": 3.0809825491720733,
+   "Mirror the other half": 3.8336516448907787
+  },
+  {
+   "kind": "3.",
+   "true": 4.64,
+   "Bite Size": 4.666121473280282,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.248163442057564,
+   "Smooth over the gaps": 5.408441913084183,
+   "Mirror the other half": 7.5958050059449445
+  },
+  {
+   "kind": "3.",
+   "true": 35.05,
+   "Bite Size": 30.280559314388814,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.4900854312619,
+   "Smooth over the gaps": 20.30112405898732,
+   "Mirror the other half": 25.137067245287405
+  },
+  {
+   "kind": "3.",
+   "true": 8.74,
+   "Bite Size": 8.743443113355873,
+   "Fill the holes only": 8.743443113355875,
+   "Stretch a string round it": 10.20030943220559,
+   "Smooth over the gaps": 9.427734968376278,
+   "Mirror the other half": 11.410819207131762
+  },
+  {
+   "kind": "3.",
+   "true": 7.25,
+   "Bite Size": 10.429135743356476,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.443697741658205,
+   "Smooth over the gaps": 3.3564198188598793,
+   "Mirror the other half": 6.01036269430052
+  },
+  {
+   "kind": "3.",
+   "true": 2.12,
+   "Bite Size": 2.121162904011694,
+   "Fill the holes only": 2.1211629040116975,
+   "Stretch a string round it": 3.9571612985481397,
+   "Smooth over the gaps": 2.836044693097717,
+   "Mirror the other half": 4.651604328839943
+  },
+  {
+   "kind": "3.",
+   "true": 4.75,
+   "Bite Size": 5.033466479542265,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.336594130564988,
+   "Smooth over the gaps": 4.656487515410978,
+   "Mirror the other half": 5.99377512990743
+  },
+  {
+   "kind": "3.",
+   "true": 3.33,
+   "Bite Size": 3.250906304341419,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.76798328957484,
+   "Smooth over the gaps": 3.962785798920432,
+   "Mirror the other half": 6.1725572022695125
+  },
+  {
+   "kind": "3.",
+   "true": 3.33,
+   "Bite Size": 3.805673014599216,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 3.2397274096151785,
+   "Smooth over the gaps": 1.2624942577896037,
+   "Mirror the other half": 3.2472370545138407
+  },
+  {
+   "kind": "3.",
+   "true": 4.63,
+   "Bite Size": 4.719322136480557,
+   "Fill the holes only": 0.41906508950597665,
+   "Stretch a string round it": 5.946050902138844,
+   "Smooth over the gaps": 4.755350525599333,
+   "Mirror the other half": 7.640070401877386
+  },
+  {
+   "kind": "9.",
+   "true": 23.11,
+   "Bite Size": 16.83455769146175,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.427625179489555,
+   "Smooth over the gaps": 5.686920083807245,
+   "Mirror the other half": 9.94998809240295
+  },
+  {
+   "kind": "9.",
+   "true": 6.85,
+   "Bite Size": 16.73395121396486,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.21077104300564,
+   "Smooth over the gaps": 4.360509415478397,
+   "Mirror the other half": 10.16502055088645
+  },
+  {
+   "kind": "9.",
+   "true": 56.67,
+   "Bite Size": 18.132880698351116,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.447690857681433,
+   "Smooth over the gaps": 14.578483959113452,
+   "Mirror the other half": 14.052237666106615
+  },
+  {
+   "kind": "9.",
+   "true": 15.12,
+   "Bite Size": 15.2850906799874,
+   "Fill the holes only": 2.289065946899904,
+   "Stretch a string round it": 16.305797616930462,
+   "Smooth over the gaps": 7.480402034747991,
+   "Mirror the other half": 17.021511064092387
+  },
+  {
+   "kind": "9.",
+   "true": 70.02,
+   "Bite Size": 66.49623093554608,
+   "Fill the holes only": 10.588693957115014,
+   "Stretch a string round it": 30.019528866105215,
+   "Smooth over the gaps": 15.627989110440732,
+   "Mirror the other half": 24.895205658894415
+  },
+  {
+   "kind": "9.",
+   "true": 12.64,
+   "Bite Size": 12.636550859598854,
+   "Fill the holes only": 12.636550859598849,
+   "Stretch a string round it": 14.975708590226787,
+   "Smooth over the gaps": 13.473306136927988,
+   "Mirror the other half": 16.48763160147222
+  },
+  {
+   "kind": "9.",
+   "true": 3.49,
+   "Bite Size": 5.090891152603409,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.096102691753913,
+   "Smooth over the gaps": 2.2060131649172754,
+   "Mirror the other half": 8.144947602110243
+  },
+  {
+   "kind": "9.",
+   "true": 3.0,
+   "Bite Size": 2.367322450816189,
+   "Fill the holes only": 1.0564183112507286,
+   "Stretch a string round it": 6.419072720737995,
+   "Smooth over the gaps": 4.095864846282293,
+   "Mirror the other half": 6.920877025738803
+  },
+  {
+   "kind": "9.",
+   "true": 26.27,
+   "Bite Size": 21.5010829644976,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.51374942067048,
+   "Smooth over the gaps": 14.01959773078907,
+   "Mirror the other half": 15.639800833906815
+  },
+  {
+   "kind": "9.",
+   "true": 23.78,
+   "Bite Size": 27.678124932054878,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.682459561775836,
+   "Smooth over the gaps": 3.116535111991381,
+   "Mirror the other half": 20.455795489872543
+  },
+  {
+   "kind": "9.",
+   "true": 15.47,
+   "Bite Size": 15.307512650836902,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.147375838400706,
+   "Smooth over the gaps": 6.767722756367334,
+   "Mirror the other half": 10.076718415002716
+  },
+  {
+   "kind": "9.",
+   "true": 45.62,
+   "Bite Size": 36.277022341484006,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.329463832257126,
+   "Smooth over the gaps": 17.5219512195122,
+   "Mirror the other half": 20.500282113974045
+  },
+  {
+   "kind": "9.",
+   "true": 5.37,
+   "Bite Size": 5.4349728688955015,
+   "Fill the holes only": 1.707943872097517,
+   "Stretch a string round it": 7.503317210974614,
+   "Smooth over the gaps": 5.96579783299247,
+   "Mirror the other half": 8.78007598142676
+  },
+  {
+   "kind": "9.",
+   "true": 62.44,
+   "Bite Size": 47.77105501077961,
+   "Fill the holes only": 0.62193992324997,
+   "Stretch a string round it": 36.67523925966525,
+   "Smooth over the gaps": 3.414571410198697,
+   "Mirror the other half": 15.136448386914514
+  },
+  {
+   "kind": "9.",
+   "true": 19.24,
+   "Bite Size": 12.479327259985984,
+   "Fill the holes only": 2.6168049404279192,
+   "Stretch a string round it": 8.611151763500658,
+   "Smooth over the gaps": 5.356168535919981,
+   "Mirror the other half": 7.826061285942021
+  },
+  {
+   "kind": "9.",
+   "true": 3.3,
+   "Bite Size": 3.297409178502605,
+   "Fill the holes only": 3.2974091785026083,
+   "Stretch a string round it": 6.289337175792509,
+   "Smooth over the gaps": 4.258626781297847,
+   "Mirror the other half": 6.226641443270431
+  },
+  {
+   "kind": "9.",
+   "true": 8.2,
+   "Bite Size": 8.305519543210217,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.80387891008463,
+   "Smooth over the gaps": 8.404055990300897,
+   "Mirror the other half": 10.461671066099232
+  },
+  {
+   "kind": "9.",
+   "true": 59.79,
+   "Bite Size": 19.880174291939,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.37808363748296,
+   "Smooth over the gaps": 6.206163655685437,
+   "Mirror the other half": 13.943057722308893
+  },
+  {
+   "kind": "9.",
+   "true": 21.91,
+   "Bite Size": 17.256454672935742,
+   "Fill the holes only": 1.295591708213062,
+   "Stretch a string round it": 10.498765725842429,
+   "Smooth over the gaps": 6.7779808556116645,
+   "Mirror the other half": 7.876691361048183
+  },
+  {
+   "kind": "9.",
+   "true": 40.36,
+   "Bite Size": 27.141588992454505,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 27.386534548349996,
+   "Smooth over the gaps": 22.654667106441128,
+   "Mirror the other half": 20.688988742329805
+  },
+  {
+   "kind": "9.",
+   "true": 64.95,
+   "Bite Size": 28.410476798884954,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.904716073147256,
+   "Smooth over the gaps": 8.512691108802139,
+   "Mirror the other half": 13.609923610624431
+  },
+  {
+   "kind": "9.",
+   "true": 18.33,
+   "Bite Size": 18.247031375143642,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.67806505421185,
+   "Smooth over the gaps": 18.519418318120294,
+   "Mirror the other half": 16.57368252727337
+  },
+  {
+   "kind": "9.",
+   "true": 15.14,
+   "Bite Size": 10.916596590474734,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.876176244901254,
+   "Smooth over the gaps": 2.3054996646545978,
+   "Mirror the other half": 5.8571659395702085
+  },
+  {
+   "kind": "9.",
+   "true": 86.17,
+   "Bite Size": 9.613853503184714,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.88672689367617,
+   "Smooth over the gaps": 17.10478276743337,
+   "Mirror the other half": 19.500088636766534
+  },
+  {
+   "kind": "9.",
+   "true": 4.42,
+   "Bite Size": 4.4211751018033745,
+   "Fill the holes only": 4.421175101803376,
+   "Stretch a string round it": 10.433929350196248,
+   "Smooth over the gaps": 5.924342481963585,
+   "Mirror the other half": 10.257810793095912
+  },
+  {
+   "kind": "9.",
+   "true": 4.22,
+   "Bite Size": 4.2200921200049795,
+   "Fill the holes only": 4.220092120004981,
+   "Stretch a string round it": 8.78212158036693,
+   "Smooth over the gaps": 5.606674027726655,
+   "Mirror the other half": 9.776904810764853
+  },
+  {
+   "kind": "9.",
+   "true": 16.99,
+   "Bite Size": 17.424389486353224,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.64654798089448,
+   "Smooth over the gaps": 1.986175115207378,
+   "Mirror the other half": 6.48111506837269
+  },
+  {
+   "kind": "9.",
+   "true": 3.66,
+   "Bite Size": 3.9896899731358455,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.534492507774948,
+   "Smooth over the gaps": 2.5821423309267733,
+   "Mirror the other half": 7.628095421047121
+  },
+  {
+   "kind": "9.",
+   "true": 3.67,
+   "Bite Size": 3.6651026844088914,
+   "Fill the holes only": 3.665102684408894,
+   "Stretch a string round it": 8.463365613009321,
+   "Smooth over the gaps": 5.1102356239108975,
+   "Mirror the other half": 10.98752709569667
+  },
+  {
+   "kind": "9.",
+   "true": 30.57,
+   "Bite Size": 39.75222292496001,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.896402044950324,
+   "Smooth over the gaps": 12.64901019472463,
+   "Mirror the other half": 17.516426424896856
+  },
+  {
+   "kind": "9.",
+   "true": 49.45,
+   "Bite Size": 37.04509404033537,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.332514168213052,
+   "Smooth over the gaps": 15.148738623175129,
+   "Mirror the other half": 18.163072935077174
+  },
+  {
+   "kind": "9.",
+   "true": 6.8,
+   "Bite Size": 3.047832531906432,
+   "Fill the holes only": 0.3567181926278251,
+   "Stretch a string round it": 10.479051911200132,
+   "Smooth over the gaps": 7.775905354747737,
+   "Mirror the other half": 11.789473684210527
+  },
+  {
+   "kind": "14.",
+   "true": 3.24,
+   "Bite Size": 3.0127989221960254,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.291979805620883,
+   "Smooth over the gaps": 2.625794670634385,
+   "Mirror the other half": 6.343914655564953
+  },
+  {
+   "kind": "14.",
+   "true": 48.45,
+   "Bite Size": 32.488883688275216,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.721663925939456,
+   "Smooth over the gaps": 17.469513285412862,
+   "Mirror the other half": 21.952044370793732
+  },
+  {
+   "kind": "14.",
+   "true": 8.04,
+   "Bite Size": 6.719312050359712,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.020392500822282,
+   "Smooth over the gaps": 7.6175897578625085,
+   "Mirror the other half": 6.1031668576116305
+  },
+  {
+   "kind": "14.",
+   "true": 11.43,
+   "Bite Size": 11.984743040685224,
+   "Fill the holes only": 0.15788914360320705,
+   "Stretch a string round it": 5.953266216680008,
+   "Smooth over the gaps": 3.6028905207921125,
+   "Mirror the other half": 4.483529890199267
+  },
+  {
+   "kind": "14.",
+   "true": 26.39,
+   "Bite Size": 23.368165108403044,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.766200263578497,
+   "Smooth over the gaps": 3.8218411683499265,
+   "Mirror the other half": 16.915641476274168
+  },
+  {
+   "kind": "14.",
+   "true": 7.23,
+   "Bite Size": 6.818736452247312,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.335847475382364,
+   "Smooth over the gaps": 7.021614885479776,
+   "Mirror the other half": 8.26337657932672
+  },
+  {
+   "kind": "14.",
+   "true": 24.31,
+   "Bite Size": 24.122767249977333,
+   "Fill the holes only": 12.781184317948902,
+   "Stretch a string round it": 24.01713023213583,
+   "Smooth over the gaps": 22.52225839801256,
+   "Mirror the other half": 22.28241521816522
+  },
+  {
+   "kind": "14.",
+   "true": 29.32,
+   "Bite Size": 26.865647626709574,
+   "Fill the holes only": 1.1654960968927375,
+   "Stretch a string round it": 28.608227182056634,
+   "Smooth over the gaps": 8.626165969765198,
+   "Mirror the other half": 24.032290413156844
+  },
+  {
+   "kind": "14.",
+   "true": 5.08,
+   "Bite Size": 5.028040997872752,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.4511111433251624,
+   "Smooth over the gaps": 5.901513699942518,
+   "Mirror the other half": 7.402787648483622
+  },
+  {
+   "kind": "14.",
+   "true": 5.27,
+   "Bite Size": 5.4345279925040995,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.677882636337308,
+   "Smooth over the gaps": 6.151199553654452,
+   "Mirror the other half": 8.01026918636446
+  },
+  {
+   "kind": "14.",
+   "true": 42.46,
+   "Bite Size": 36.622558677070565,
+   "Fill the holes only": 5.794595093156241,
+   "Stretch a string round it": 34.3008764171424,
+   "Smooth over the gaps": 21.288893170214816,
+   "Mirror the other half": 29.283575372578884
+  },
+  {
+   "kind": "14.",
+   "true": 10.42,
+   "Bite Size": 10.008893554360029,
+   "Fill the holes only": 0.11166313336462563,
+   "Stretch a string round it": 12.831520971614175,
+   "Smooth over the gaps": 5.477710907949341,
+   "Mirror the other half": 11.164203163454756
+  },
+  {
+   "kind": "14.",
+   "true": 4.64,
+   "Bite Size": 5.540208021979681,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.090258288184181,
+   "Smooth over the gaps": 2.734253559659272,
+   "Mirror the other half": 4.455574048342525
+  },
+  {
+   "kind": "14.",
+   "true": 20.01,
+   "Bite Size": 20.185490411532324,
+   "Fill the holes only": 15.580552327190212,
+   "Stretch a string round it": 21.828757382803985,
+   "Smooth over the gaps": 19.425552987784744,
+   "Mirror the other half": 19.985574716412035
+  },
+  {
+   "kind": "14.",
+   "true": 6.61,
+   "Bite Size": 6.612233971355909,
+   "Fill the holes only": 6.6122339713559075,
+   "Stretch a string round it": 9.07866730376613,
+   "Smooth over the gaps": 7.435470318557725,
+   "Mirror the other half": 8.350118224012615
+  },
+  {
+   "kind": "14.",
+   "true": 2.21,
+   "Bite Size": 2.211367336892726,
+   "Fill the holes only": 2.2113673368927222,
+   "Stretch a string round it": 4.286861449132129,
+   "Smooth over the gaps": 2.9415080866416976,
+   "Mirror the other half": 5.052819922056917
+  },
+  {
+   "kind": "14.",
+   "true": 3.73,
+   "Bite Size": 3.7516697411106166,
+   "Fill the holes only": 0.0515225576325995,
+   "Stretch a string round it": 5.899327106058538,
+   "Smooth over the gaps": 4.219574877514587,
+   "Mirror the other half": 6.443914081145586
+  },
+  {
+   "kind": "14.",
+   "true": 60.7,
+   "Bite Size": 51.68577437080253,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.770952645874917,
+   "Smooth over the gaps": 1.51420867040033,
+   "Mirror the other half": 4.489221175445069
+  },
+  {
+   "kind": "14.",
+   "true": 17.97,
+   "Bite Size": 9.937805832195096,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.45717898908778,
+   "Smooth over the gaps": 6.815125819818335,
+   "Mirror the other half": 8.86216937962131
+  },
+  {
+   "kind": "14.",
+   "true": 76.24,
+   "Bite Size": 18.545833152574726,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.913079642337287,
+   "Smooth over the gaps": 6.865079365079363,
+   "Mirror the other half": 12.010872112095228
+  },
+  {
+   "kind": "14.",
+   "true": 6.1,
+   "Bite Size": 6.070787675155588,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.722027032095924,
+   "Smooth over the gaps": 6.629303037587131,
+   "Mirror the other half": 8.294192201595463
+  },
+  {
+   "kind": "14.",
+   "true": 4.93,
+   "Bite Size": 4.95981665866613,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.892248818188641,
+   "Smooth over the gaps": 5.661015386034219,
+   "Mirror the other half": 8.233781379423766
+  },
+  {
+   "kind": "14.",
+   "true": 6.51,
+   "Bite Size": 6.4717073769485705,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.104735774782302,
+   "Smooth over the gaps": 6.978376646167462,
+   "Mirror the other half": 9.096602940737863
+  },
+  {
+   "kind": "14.",
+   "true": 2.01,
+   "Bite Size": 2.0104681309005525,
+   "Fill the holes only": 2.0104681309005556,
+   "Stretch a string round it": 5.394896336759913,
+   "Smooth over the gaps": 3.1287779873301447,
+   "Mirror the other half": 5.118570210616058
+  },
+  {
+   "kind": "14.",
+   "true": 3.46,
+   "Bite Size": 3.5649574899725893,
+   "Fill the holes only": 1.4278251784781482,
+   "Stretch a string round it": 5.969135056776997,
+   "Smooth over the gaps": 4.33239618380421,
+   "Mirror the other half": 7.088717137656298
+  },
+  {
+   "kind": "14.",
+   "true": 12.73,
+   "Bite Size": 14.589522848812305,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.90583327125084,
+   "Smooth over the gaps": 5.926670015067803,
+   "Mirror the other half": 6.423726760733972
+  },
+  {
+   "kind": "14.",
+   "true": 74.42,
+   "Bite Size": 14.044207174299897,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.29384865672954,
+   "Smooth over the gaps": 2.2422241158926326,
+   "Mirror the other half": 7.684956998440883
+  },
+  {
+   "kind": "14.",
+   "true": 13.51,
+   "Bite Size": 12.314718591040858,
+   "Fill the holes only": 3.651060760863034,
+   "Stretch a string round it": 12.582474507879382,
+   "Smooth over the gaps": 9.561955264716671,
+   "Mirror the other half": 9.368949190869902
+  },
+  {
+   "kind": "14.",
+   "true": 31.59,
+   "Bite Size": 46.08701878326452,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 4.24535300226786,
+   "Smooth over the gaps": 1.2977366075329844,
+   "Mirror the other half": 4.742024585151916
+  },
+  {
+   "kind": "14.",
+   "true": 18.18,
+   "Bite Size": 17.709748513117773,
+   "Fill the holes only": 5.059300928264165,
+   "Stretch a string round it": 19.924204588853968,
+   "Smooth over the gaps": 15.03296497763369,
+   "Mirror the other half": 16.861369528747904
+  },
+  {
+   "kind": "20.",
+   "true": 10.46,
+   "Bite Size": 11.438985614021481,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.604236525721763,
+   "Smooth over the gaps": 2.783807942791472,
+   "Mirror the other half": 7.832929782082321
+  },
+  {
+   "kind": "20.",
+   "true": 54.92,
+   "Bite Size": 43.38790200859167,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.458720819889919,
+   "Smooth over the gaps": 2.098182913362112,
+   "Mirror the other half": 10.973160489318968
+  },
+  {
+   "kind": "20.",
+   "true": 4.38,
+   "Bite Size": 2.361236369599082,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 6.22465451395724,
+   "Smooth over the gaps": 3.4066023197339645,
+   "Mirror the other half": 9.16094584286804
+  },
+  {
+   "kind": "20.",
+   "true": 2.75,
+   "Bite Size": 1.8127370732681174,
+   "Fill the holes only": 1.8127370732681225,
+   "Stretch a string round it": 7.319187426977725,
+   "Smooth over the gaps": 4.367270747452745,
+   "Mirror the other half": 9.598558929490475
+  },
+  {
+   "kind": "20.",
+   "true": 12.61,
+   "Bite Size": 10.836549756670582,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.754730854069113,
+   "Smooth over the gaps": 6.130471268936888,
+   "Mirror the other half": 17.025845240883896
+  },
+  {
+   "kind": "20.",
+   "true": 63.59,
+   "Bite Size": 32.8700539226855,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.191700712969638,
+   "Smooth over the gaps": 13.019090730171223,
+   "Mirror the other half": 17.02806721111424
+  },
+  {
+   "kind": "20.",
+   "true": 4.27,
+   "Bite Size": 4.280890746844602,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.782660821999922,
+   "Smooth over the gaps": 3.226724102897549,
+   "Mirror the other half": 10.051371156606482
+  },
+  {
+   "kind": "20.",
+   "true": 60.46,
+   "Bite Size": 32.81782065834279,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 10.837020996139724,
+   "Smooth over the gaps": 3.5641547861507084,
+   "Mirror the other half": 8.537763183310798
+  },
+  {
+   "kind": "20.",
+   "true": 5.45,
+   "Bite Size": 5.425670640834575,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.08330922765403,
+   "Smooth over the gaps": 6.358941252420913,
+   "Mirror the other half": 12.998586178826955
+  },
+  {
+   "kind": "20.",
+   "true": 4.69,
+   "Bite Size": 0.0,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.483336303689182,
+   "Smooth over the gaps": 3.928905519176795,
+   "Mirror the other half": 9.575170592119742
+  },
+  {
+   "kind": "20.",
+   "true": 54.64,
+   "Bite Size": 31.50694163633913,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.151830094893809,
+   "Smooth over the gaps": 4.527947393142318,
+   "Mirror the other half": 7.356426618049228
+  },
+  {
+   "kind": "20.",
+   "true": 16.72,
+   "Bite Size": 13.431554209788946,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.208254614154919,
+   "Smooth over the gaps": 3.208691258211216,
+   "Mirror the other half": 6.5062475595470515
+  },
+  {
+   "kind": "20.",
+   "true": 18.57,
+   "Bite Size": 6.029951963831591,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.183313319062284,
+   "Smooth over the gaps": 8.657437925730605,
+   "Mirror the other half": 10.803561849586952
+  },
+  {
+   "kind": "20.",
+   "true": 58.51,
+   "Bite Size": 33.51619448410611,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 30.349551251771377,
+   "Smooth over the gaps": 19.75510204081633,
+   "Mirror the other half": 23.981783811651493
+  },
+  {
+   "kind": "20.",
+   "true": 51.09,
+   "Bite Size": 41.235187671472765,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.63070854195115,
+   "Smooth over the gaps": 7.514928801102439,
+   "Mirror the other half": 13.543455857093779
+  },
+  {
+   "kind": "20.",
+   "true": 15.75,
+   "Bite Size": 13.474898413946782,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.97817983453041,
+   "Smooth over the gaps": 5.941863778854373,
+   "Mirror the other half": 12.275183839815718
+  },
+  {
+   "kind": "20.",
+   "true": 5.36,
+   "Bite Size": 7.020506634499397,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.707402265908375,
+   "Smooth over the gaps": 6.077886630599016,
+   "Mirror the other half": 13.610687707343317
+  },
+  {
+   "kind": "20.",
+   "true": 27.06,
+   "Bite Size": 12.415817648074599,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 7.225169197000181,
+   "Smooth over the gaps": 2.8042159054615157,
+   "Mirror the other half": 4.911886014248223
+  },
+  {
+   "kind": "20.",
+   "true": 66.11,
+   "Bite Size": 35.75668932289426,
+   "Fill the holes only": 10.036144578313255,
+   "Stretch a string round it": 28.449597546952855,
+   "Smooth over the gaps": 19.205799610473928,
+   "Mirror the other half": 21.24248496993988
+  },
+  {
+   "kind": "20.",
+   "true": 37.58,
+   "Bite Size": 16.179085178600292,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.399489237504563,
+   "Smooth over the gaps": 1.519179642992785,
+   "Mirror the other half": 7.913583900562293
+  },
+  {
+   "kind": "20.",
+   "true": 72.26,
+   "Bite Size": 39.42344406261932,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.29263870421854,
+   "Smooth over the gaps": 8.978772231784282,
+   "Mirror the other half": 16.18016114119667
+  },
+  {
+   "kind": "20.",
+   "true": 88.09,
+   "Bite Size": 11.666666666666666,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.10807736063709,
+   "Smooth over the gaps": 5.548083389374581,
+   "Mirror the other half": 11.555415617128462
+  },
+  {
+   "kind": "20.",
+   "true": 37.96,
+   "Bite Size": 42.56356434302739,
+   "Fill the holes only": 0.8474576271186418,
+   "Stretch a string round it": 7.763823193606267,
+   "Smooth over the gaps": 3.0072608770224662,
+   "Mirror the other half": 10.171555649687603
+  },
+  {
+   "kind": "20.",
+   "true": 73.03,
+   "Bite Size": 17.912291537986412,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.560975609756099,
+   "Smooth over the gaps": 4.42286947141316,
+   "Mirror the other half": 8.957013187189588
+  },
+  {
+   "kind": "20.",
+   "true": 4.53,
+   "Bite Size": 4.005605512086886,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.61404537624162,
+   "Smooth over the gaps": 5.31044810505702,
+   "Mirror the other half": 8.82200695112031
+  },
+  {
+   "kind": "20.",
+   "true": 58.35,
+   "Bite Size": 19.729539591964354,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.506270320483043,
+   "Smooth over the gaps": 11.634110661733066,
+   "Mirror the other half": 13.633305298570232
+  },
+  {
+   "kind": "20.",
+   "true": 4.68,
+   "Bite Size": 4.899538483054403,
+   "Fill the holes only": 3.550659543284007,
+   "Stretch a string round it": 15.345671839986718,
+   "Smooth over the gaps": 6.297368058426345,
+   "Mirror the other half": 12.667494327668138
+  },
+  {
+   "kind": "20.",
+   "true": 2.12,
+   "Bite Size": 2.0436635119339392,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.680285066833065,
+   "Smooth over the gaps": 3.613697918599046,
+   "Mirror the other half": 8.45373176404257
+  },
+  {
+   "kind": "20.",
+   "true": 87.85,
+   "Bite Size": 17.439293598233995,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.616822429906538,
+   "Smooth over the gaps": 5.3563897089835555,
+   "Mirror the other half": 8.220858895705518
+  },
+  {
+   "kind": "20.",
+   "true": 18.91,
+   "Bite Size": 12.015524204122306,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.322549952426264,
+   "Smooth over the gaps": 1.8603018603018606,
+   "Mirror the other half": 10.23116438356164
+  },
+  {
+   "kind": "27.",
+   "true": 45.2,
+   "Bite Size": 21.961070933989845,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.932469935245138,
+   "Smooth over the gaps": 9.88561910049972,
+   "Mirror the other half": 13.859284106831982
+  },
+  {
+   "kind": "27.",
+   "true": 80.92,
+   "Bite Size": 34.475260230999574,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.467484752737164,
+   "Smooth over the gaps": 6.619589514326352,
+   "Mirror the other half": 18.5997077188787
+  },
+  {
+   "kind": "27.",
+   "true": 11.69,
+   "Bite Size": 11.87984650596099,
+   "Fill the holes only": 1.2555504516919336,
+   "Stretch a string round it": 23.158344172930466,
+   "Smooth over the gaps": 13.101868487243983,
+   "Mirror the other half": 14.95356887741085
+  },
+  {
+   "kind": "27.",
+   "true": 81.14,
+   "Bite Size": 56.19397839577109,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 37.063069012689276,
+   "Smooth over the gaps": 2.7409243329931443,
+   "Mirror the other half": 11.665783898305083
+  },
+  {
+   "kind": "27.",
+   "true": 2.91,
+   "Bite Size": 18.711056741399613,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 11.154845803968616,
+   "Smooth over the gaps": 3.757597087050102,
+   "Mirror the other half": 7.3638815420895565
+  },
+  {
+   "kind": "27.",
+   "true": 62.89,
+   "Bite Size": 13.762840618076137,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 32.5303917154435,
+   "Smooth over the gaps": 18.980292503581953,
+   "Mirror the other half": 17.12982165076732
+  },
+  {
+   "kind": "27.",
+   "true": 37.01,
+   "Bite Size": 20.388986372357696,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.017376395903803,
+   "Smooth over the gaps": 15.863359850257375,
+   "Mirror the other half": 19.87918997870971
+  },
+  {
+   "kind": "27.",
+   "true": 2.34,
+   "Bite Size": 44.68770080549371,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.746193401228513,
+   "Smooth over the gaps": 3.8453726897298757,
+   "Mirror the other half": 8.552603339485776
+  },
+  {
+   "kind": "27.",
+   "true": 11.49,
+   "Bite Size": 30.509063732902305,
+   "Fill the holes only": 1.6335768937436934,
+   "Stretch a string round it": 15.782711264638971,
+   "Smooth over the gaps": 7.556963342311828,
+   "Mirror the other half": 11.97534261654466
+  },
+  {
+   "kind": "27.",
+   "true": 4.64,
+   "Bite Size": 44.991655896708785,
+   "Fill the holes only": 4.635531095690759,
+   "Stretch a string round it": 16.682504086054205,
+   "Smooth over the gaps": 6.587260155758923,
+   "Mirror the other half": 10.609057357828844
+  },
+  {
+   "kind": "27.",
+   "true": 2.45,
+   "Bite Size": 19.526889520240182,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.397244023598445,
+   "Smooth over the gaps": 4.204744429253315,
+   "Mirror the other half": 9.934939731865999
+  },
+  {
+   "kind": "27.",
+   "true": 2.57,
+   "Bite Size": 8.770300233714869,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 14.68640545463037,
+   "Smooth over the gaps": 2.3978201634877405,
+   "Mirror the other half": 7.395879800478522
+  },
+  {
+   "kind": "27.",
+   "true": 23.64,
+   "Bite Size": 43.97491166954896,
+   "Fill the holes only": 2.8189229532667337,
+   "Stretch a string round it": 32.931165988133095,
+   "Smooth over the gaps": 16.454228002418468,
+   "Mirror the other half": 16.36754406551464
+  },
+  {
+   "kind": "27.",
+   "true": 27.79,
+   "Bite Size": 14.409777214655264,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.787961107599621,
+   "Smooth over the gaps": 2.412231200999204,
+   "Mirror the other half": 7.073051901527528
+  },
+  {
+   "kind": "27.",
+   "true": 5.43,
+   "Bite Size": 15.988961046072301,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 5.811212337008575,
+   "Smooth over the gaps": 1.3464506172839452,
+   "Mirror the other half": 5.227070567305791
+  },
+  {
+   "kind": "27.",
+   "true": 17.18,
+   "Bite Size": 13.262330143230573,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 21.3608586649953,
+   "Smooth over the gaps": 16.007698422660145,
+   "Mirror the other half": 15.95759155180173
+  },
+  {
+   "kind": "27.",
+   "true": 54.87,
+   "Bite Size": 14.01110447497069,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 36.02731835760717,
+   "Smooth over the gaps": 17.484610486096376,
+   "Mirror the other half": 18.84212284437764
+  },
+  {
+   "kind": "27.",
+   "true": 12.6,
+   "Bite Size": 17.37236366328936,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 25.113246166407556,
+   "Smooth over the gaps": 13.875561158204807,
+   "Mirror the other half": 13.315811960279134
+  },
+  {
+   "kind": "27.",
+   "true": 4.44,
+   "Bite Size": 35.240137491722116,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.394233766756162,
+   "Smooth over the gaps": 5.999748246306657,
+   "Mirror the other half": 8.041241729824133
+  },
+  {
+   "kind": "27.",
+   "true": 10.78,
+   "Bite Size": 17.355089390503753,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.59827311974551,
+   "Smooth over the gaps": 9.592900057338017,
+   "Mirror the other half": 9.115970177307187
+  },
+  {
+   "kind": "27.",
+   "true": 2.53,
+   "Bite Size": 17.671132467320927,
+   "Fill the holes only": 1.6144141513680599,
+   "Stretch a string round it": 10.271061945920756,
+   "Smooth over the gaps": 3.1636172047130984,
+   "Mirror the other half": 7.493622813740409
+  },
+  {
+   "kind": "27.",
+   "true": 16.01,
+   "Bite Size": 19.133326812090385,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.684255267472217,
+   "Smooth over the gaps": 2.5520127305946883,
+   "Mirror the other half": 6.732477788746294
+  },
+  {
+   "kind": "27.",
+   "true": 6.76,
+   "Bite Size": 37.45988756206656,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 15.064981386120957,
+   "Smooth over the gaps": 7.714479484571046,
+   "Mirror the other half": 10.028808916595821
+  },
+  {
+   "kind": "27.",
+   "true": 3.04,
+   "Bite Size": 17.176998478633465,
+   "Fill the holes only": 3.024870910279831,
+   "Stretch a string round it": 15.325398934861145,
+   "Smooth over the gaps": 5.087943857171229,
+   "Mirror the other half": 9.900803418982473
+  },
+  {
+   "kind": "27.",
+   "true": 4.3,
+   "Bite Size": 31.95403694652317,
+   "Fill the holes only": 4.300581736670761,
+   "Stretch a string round it": 15.603584607274644,
+   "Smooth over the gaps": 6.0514927015330455,
+   "Mirror the other half": 11.42549470959584
+  },
+  {
+   "kind": "27.",
+   "true": 50.98,
+   "Bite Size": 19.883493563630438,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 38.06937162470675,
+   "Smooth over the gaps": 9.891872079171627,
+   "Mirror the other half": 19.260217172650208
+  },
+  {
+   "kind": "27.",
+   "true": 6.41,
+   "Bite Size": 27.497432016002595,
+   "Fill the holes only": 6.413208837527396,
+   "Stretch a string round it": 19.956548727498447,
+   "Smooth over the gaps": 8.338573420455475,
+   "Mirror the other half": 12.184708871369077
+  },
+  {
+   "kind": "27.",
+   "true": 60.62,
+   "Bite Size": 45.22341923801511,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 35.64552174660478,
+   "Smooth over the gaps": 7.9486076104997805,
+   "Mirror the other half": 18.060685654874277
+  },
+  {
+   "kind": "31.",
+   "true": 4.0,
+   "Bite Size": 4.698614751029577,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.118073537027453,
+   "Smooth over the gaps": 5.144305118220272,
+   "Mirror the other half": 7.868543921242177
+  },
+  {
+   "kind": "31.",
+   "true": 68.24,
+   "Bite Size": 39.10573892563987,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 29.932650539991236,
+   "Smooth over the gaps": 16.383697151281684,
+   "Mirror the other half": 22.04141355917173
+  },
+  {
+   "kind": "31.",
+   "true": 10.73,
+   "Bite Size": 10.675423978041369,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 19.42225497420781,
+   "Smooth over the gaps": 11.363304745383507,
+   "Mirror the other half": 10.89380011734794
+  },
+  {
+   "kind": "31.",
+   "true": 2.31,
+   "Bite Size": 2.6810659789383195,
+   "Fill the holes only": 2.3101538904070185,
+   "Stretch a string round it": 8.984473142053162,
+   "Smooth over the gaps": 4.009963080075607,
+   "Mirror the other half": 7.2095763392018615
+  },
+  {
+   "kind": "31.",
+   "true": 12.88,
+   "Bite Size": 13.82825287244559,
+   "Fill the holes only": 12.882350049969693,
+   "Stretch a string round it": 19.216687176214997,
+   "Smooth over the gaps": 14.479630731621018,
+   "Mirror the other half": 17.921091627562358
+  },
+  {
+   "kind": "31.",
+   "true": 34.68,
+   "Bite Size": 15.86205444554393,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 23.15989847715736,
+   "Smooth over the gaps": 5.448824113945017,
+   "Mirror the other half": 14.636334508170457
+  },
+  {
+   "kind": "31.",
+   "true": 78.32,
+   "Bite Size": 56.158605174353205,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 55.78183055847066,
+   "Smooth over the gaps": 14.038376709307453,
+   "Mirror the other half": 28.718394220657494
+  },
+  {
+   "kind": "31.",
+   "true": 17.43,
+   "Bite Size": 15.291790635440387,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 12.937337706710405,
+   "Smooth over the gaps": 7.608774474256707,
+   "Mirror the other half": 6.026073647913554
+  },
+  {
+   "kind": "31.",
+   "true": 83.51,
+   "Bite Size": 51.052999301327475,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 35.29916221386635,
+   "Smooth over the gaps": 11.512089498376032,
+   "Mirror the other half": 20.247194665799316
+  },
+  {
+   "kind": "31.",
+   "true": 48.03,
+   "Bite Size": 44.90603541741959,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.675627694648746,
+   "Smooth over the gaps": 2.538119745548706,
+   "Mirror the other half": 8.611594029134938
+  },
+  {
+   "kind": "31.",
+   "true": 3.71,
+   "Bite Size": 3.0053864748091894,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 8.704921263369103,
+   "Smooth over the gaps": 2.861173061893596,
+   "Mirror the other half": 3.870821700746996
+  },
+  {
+   "kind": "31.",
+   "true": 46.75,
+   "Bite Size": 44.35492957746479,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 20.626289143071443,
+   "Smooth over the gaps": 6.192420932662168,
+   "Mirror the other half": 9.908786865308606
+  },
+  {
+   "kind": "31.",
+   "true": 5.33,
+   "Bite Size": 5.807725321888412,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 13.919264500541273,
+   "Smooth over the gaps": 6.924629764711865,
+   "Mirror the other half": 10.068841173578102
+  },
+  {
+   "kind": "31.",
+   "true": 12.06,
+   "Bite Size": 10.601866875369844,
+   "Fill the holes only": 0.09173137639730822,
+   "Stretch a string round it": 19.64552270816533,
+   "Smooth over the gaps": 5.831138278406689,
+   "Mirror the other half": 13.2400889218229
+  },
+  {
+   "kind": "31.",
+   "true": 14.32,
+   "Bite Size": 10.429424803696886,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 16.78098329755484,
+   "Smooth over the gaps": 8.530760229430834,
+   "Mirror the other half": 12.566241863023741
+  },
+  {
+   "kind": "31.",
+   "true": 2.69,
+   "Bite Size": 2.690537233422678,
+   "Fill the holes only": 2.690537233422674,
+   "Stretch a string round it": 12.078496406854612,
+   "Smooth over the gaps": 4.219717825189262,
+   "Mirror the other half": 4.548182441700965
+  },
+  {
+   "kind": "31.",
+   "true": 41.97,
+   "Bite Size": 24.419569805772287,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 35.20513967389094,
+   "Smooth over the gaps": 6.253676903165073,
+   "Mirror the other half": 21.160696615871753
+  },
+  {
+   "kind": "31.",
+   "true": 59.48,
+   "Bite Size": 14.23338759804647,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 24.145942408376964,
+   "Smooth over the gaps": 14.369620627239478,
+   "Mirror the other half": 18.731594446781664
+  },
+  {
+   "kind": "31.",
+   "true": 45.57,
+   "Bite Size": 37.51931918223613,
+   "Fill the holes only": 10.750614799910574,
+   "Stretch a string round it": 25.495730882284327,
+   "Smooth over the gaps": 21.965939355437737,
+   "Mirror the other half": 24.416623278269512
+  },
+  {
+   "kind": "31.",
+   "true": 26.89,
+   "Bite Size": 23.635245271413194,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 33.04570581097479,
+   "Smooth over the gaps": 8.221565107191886,
+   "Mirror the other half": 23.78091562883705
+  },
+  {
+   "kind": "31.",
+   "true": 49.42,
+   "Bite Size": 49.107142857142854,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.028761837951603,
+   "Smooth over the gaps": 5.65199838514332,
+   "Mirror the other half": 12.06351595424443
+  },
+  {
+   "kind": "31.",
+   "true": 9.56,
+   "Bite Size": 8.454793338172117,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 17.849912862851415,
+   "Smooth over the gaps": 8.247807793637685,
+   "Mirror the other half": 9.349261849261847
+  },
+  {
+   "kind": "31.",
+   "true": 16.81,
+   "Bite Size": 16.608583255616093,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.81318148776351,
+   "Smooth over the gaps": 5.824094604582408,
+   "Mirror the other half": 19.03415409054805
+  },
+  {
+   "kind": "31.",
+   "true": 22.38,
+   "Bite Size": 18.04907726627459,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 22.088233747568054,
+   "Smooth over the gaps": 12.580632473253617,
+   "Mirror the other half": 17.98708487084871
+  },
+  {
+   "kind": "31.",
+   "true": 14.44,
+   "Bite Size": 14.438656096640242,
+   "Fill the holes only": 14.438656096640246,
+   "Stretch a string round it": 20.416017078891556,
+   "Smooth over the gaps": 15.662489209061414,
+   "Mirror the other half": 18.619213810734337
+  },
+  {
+   "kind": "31.",
+   "true": 12.87,
+   "Bite Size": 9.676277093389492,
+   "Fill the holes only": 1.039326989831335,
+   "Stretch a string round it": 7.952214540758185,
+   "Smooth over the gaps": 3.236433334664379,
+   "Mirror the other half": 7.6962632841960925
+  },
+  {
+   "kind": "31.",
+   "true": 7.5,
+   "Bite Size": 7.4242035766938015,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 9.013450089772256,
+   "Smooth over the gaps": 2.1079386596628003,
+   "Mirror the other half": 4.308288610614197
+  },
+  {
+   "kind": "31.",
+   "true": 12.43,
+   "Bite Size": 13.83642206612725,
+   "Fill the holes only": 0.0,
+   "Stretch a string round it": 18.466790067068917,
+   "Smooth over the gaps": 5.812274368231051,
+   "Mirror the other half": 15.444256082967689
+  }
+ ]
+}

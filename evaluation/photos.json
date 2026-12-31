@@ -1,0 +1,1720 @@
+{
+ "leaves": 340,
+ "new_species_leaves": 302,
+ "not_found": 0,
+ "methods": {
+  "Bite Size": {
+   "typical": 2.88,
+   "average": 8.77,
+   "lean": -5.46,
+   "within_5": 59.71,
+   "new_typical": 2.97,
+   "new_average": 8.89,
+   "average_0_10": 2.4,
+   "average_10_25": 5.06,
+   "average_25_100": 21.66
+  }
+ },
+ "rows": [
+  {
+   "kind": "1. Quercus suber",
+   "true": 3.04,
+   "Bite Size": 6.195636596148122
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 2.01,
+   "Bite Size": 2.1123045432484333
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 23.26,
+   "Bite Size": 13.736420230296618
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 11.77,
+   "Bite Size": 10.892579270936967
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 74.44,
+   "Bite Size": 12.805474095796676
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 2.63,
+   "Bite Size": 3.1925754060324825
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 6.01,
+   "Bite Size": 6.301871673058211
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 16.94,
+   "Bite Size": 19.006916607718306
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 8.63,
+   "Bite Size": 8.74055874055874
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 32.82,
+   "Bite Size": 42.74995310448321
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 4.64,
+   "Bite Size": 4.895814675503015
+  },
+  {
+   "kind": "1. Quercus suber",
+   "true": 11.52,
+   "Bite Size": 14.39347495801903
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 2.81,
+   "Bite Size": 1.5511523445699174
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 34.22,
+   "Bite Size": 41.79217085981254
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 8.33,
+   "Bite Size": 7.8221217553979265
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 5.92,
+   "Bite Size": 5.23869002691817
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 25.33,
+   "Bite Size": 8.815401277215521
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 5.88,
+   "Bite Size": 4.947089080365626
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 2.6,
+   "Bite Size": 3.4108570944132026
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 6.5,
+   "Bite Size": 6.566286599658337
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 10.4,
+   "Bite Size": 9.851632047477745
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 20.1,
+   "Bite Size": 16.908032378943197
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 5.61,
+   "Bite Size": 7.199589019798701
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 42.73,
+   "Bite Size": 5.874154539864726
+  },
+  {
+   "kind": "10. Tilia tomentosa",
+   "true": 17.93,
+   "Bite Size": 8.729111037772643
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.06,
+   "Bite Size": 1.4469745078472285
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.74,
+   "Bite Size": 3.6887424258530883
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 29.09,
+   "Bite Size": 6.701030927835052
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.68,
+   "Bite Size": 0.8234135863241744
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 32.03,
+   "Bite Size": 13.055365686944635
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.35,
+   "Bite Size": 6.727408463130748
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 36.81,
+   "Bite Size": 2.1450221496852415
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 18.32,
+   "Bite Size": 1.94884287454324
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 4.36,
+   "Bite Size": 3.8478549314462627
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 12.98,
+   "Bite Size": 1.208729714605484
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 6.09,
+   "Bite Size": 1.7323956200480726
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 15.05,
+   "Bite Size": 11.410711104633274
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.75,
+   "Bite Size": 2.9437667472408044
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.91,
+   "Bite Size": 3.2783903979367466
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 54.85,
+   "Bite Size": 23.10302100542837
+  },
+  {
+   "kind": "11. Acer palmaturu",
+   "true": 3.59,
+   "Bite Size": 2.2173754998182478
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 43.43,
+   "Bite Size": 42.338856172427484
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.85,
+   "Bite Size": 4.960257317032097
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 5.89,
+   "Bite Size": 6.136668287006349
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 2.7,
+   "Bite Size": 2.9963081874027235
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 57.63,
+   "Bite Size": 15.50679378735549
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.63,
+   "Bite Size": 3.8869293560415197
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 4.64,
+   "Bite Size": 4.318783599454385
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.71,
+   "Bite Size": 3.94010941549093
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 22.73,
+   "Bite Size": 27.060475111170366
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 7.32,
+   "Bite Size": 5.708052271867139
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 20.45,
+   "Bite Size": 24.25934410698061
+  },
+  {
+   "kind": "12. Celtis sp",
+   "true": 3.54,
+   "Bite Size": 3.7233946364310384
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 45.96,
+   "Bite Size": 18.72390001815651
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 4.71,
+   "Bite Size": 3.294795194236535
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 43.39,
+   "Bite Size": 65.54540997671283
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 2.58,
+   "Bite Size": 3.3209290388810473
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 7.57,
+   "Bite Size": 4.99353169469599
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 3.09,
+   "Bite Size": 3.0378172664888674
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 39.37,
+   "Bite Size": 46.141254162352745
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 31.8,
+   "Bite Size": 40.07907342169957
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 10.0,
+   "Bite Size": 10.262235776265085
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 6.32,
+   "Bite Size": 6.482889259988535
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 2.77,
+   "Bite Size": 2.6174210076857385
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 2.71,
+   "Bite Size": 2.7607556611128232
+  },
+  {
+   "kind": "13. Corylus avellana",
+   "true": 42.55,
+   "Bite Size": 11.987283864464604
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 31.91,
+   "Bite Size": 27.260070017303125
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 28.19,
+   "Bite Size": 34.697288006111535
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 4.94,
+   "Bite Size": 5.421150120894193
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 7.16,
+   "Bite Size": 7.250377485249805
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 48.48,
+   "Bite Size": 35.21647587536935
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 15.02,
+   "Bite Size": 17.66692532239589
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 4.51,
+   "Bite Size": 6.047812436376884
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 11.59,
+   "Bite Size": 9.913629820440942
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 8.51,
+   "Bite Size": 11.470433186090055
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 2.32,
+   "Bite Size": 2.441142416055577
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 7.38,
+   "Bite Size": 6.820958103601968
+  },
+  {
+   "kind": "14. Castanea sativa",
+   "true": 3.0,
+   "Bite Size": 3.3170885080962114
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 22.0,
+   "Bite Size": 34.40757355851696
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 13.76,
+   "Bite Size": 11.546814155505157
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 42.54,
+   "Bite Size": 13.646566513283418
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 61.74,
+   "Bite Size": 40.19641248135444
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 23.46,
+   "Bite Size": 11.326540434250512
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 11.85,
+   "Bite Size": 12.995758450303905
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 2.08,
+   "Bite Size": 6.008429496804084
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 15.47,
+   "Bite Size": 4.573626356953748
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 10.61,
+   "Bite Size": 9.732369226481135
+  },
+  {
+   "kind": "15. Populus alba",
+   "true": 30.27,
+   "Bite Size": 11.022793115548772
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 7.58,
+   "Bite Size": 7.720604145929805
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 43.91,
+   "Bite Size": 19.071462525748693
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 14.06,
+   "Bite Size": 13.53739301464374
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.86,
+   "Bite Size": 2.81633358290618
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.7,
+   "Bite Size": 2.8611223956822007
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.63,
+   "Bite Size": 2.7964263581904567
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 25.24,
+   "Bite Size": 18.596756712541666
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 54.85,
+   "Bite Size": 15.980275279072288
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 10.55,
+   "Bite Size": 10.65238359687838
+  },
+  {
+   "kind": "2. Salix atrocinerea",
+   "true": 2.02,
+   "Bite Size": 5.598162962073571
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 86.44,
+   "Bite Size": 58.70148520464079
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 31.36,
+   "Bite Size": 16.21860716567553
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.39,
+   "Bite Size": 2.3178457491041593
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 22.15,
+   "Bite Size": 18.164485883674164
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.04,
+   "Bite Size": 2.116172440923519
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 55.4,
+   "Bite Size": 9.849203838447748
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 29.16,
+   "Bite Size": 18.73674001333576
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.81,
+   "Bite Size": 0.8458337365721474
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 70.03,
+   "Bite Size": 54.41093527089347
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 24.93,
+   "Bite Size": 11.621172306537245
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 2.16,
+   "Bite Size": 2.417477466722378
+  },
+  {
+   "kind": "22. Primula vulgaris",
+   "true": 10.14,
+   "Bite Size": 3.533164592073784
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 10.67,
+   "Bite Size": 5.5816456315429015
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 3.27,
+   "Bite Size": 4.995164613379305
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 3.1,
+   "Bite Size": 0.5923457818501551
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 67.69,
+   "Bite Size": 23.19327731092437
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 11.81,
+   "Bite Size": 7.050084204212518
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 11.01,
+   "Bite Size": 5.952772479115964
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 20.56,
+   "Bite Size": 3.4631898956341867
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 20.78,
+   "Bite Size": 43.62031189586287
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 5.67,
+   "Bite Size": 3.37213970293055
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 33.81,
+   "Bite Size": 8.768286492223915
+  },
+  {
+   "kind": "23. Erodium sp",
+   "true": 58.29,
+   "Bite Size": 9.926189870195978
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 73.14,
+   "Bite Size": 33.68253840585538
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 10.75,
+   "Bite Size": 10.850034554250172
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 2.17,
+   "Bite Size": 2.122330356972142
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 12.56,
+   "Bite Size": 12.07329709167814
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 55.95,
+   "Bite Size": 36.51533044657307
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 2.66,
+   "Bite Size": 8.72860449146723
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 3.05,
+   "Bite Size": 3.155889724310777
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 18.42,
+   "Bite Size": 18.729165598235806
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 32.12,
+   "Bite Size": 38.668106626237034
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 6.93,
+   "Bite Size": 6.98886777083899
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 2.64,
+   "Bite Size": 2.657986196093788
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 7.64,
+   "Bite Size": 7.697115179750863
+  },
+  {
+   "kind": "24. Bougainvillea sp",
+   "true": 11.53,
+   "Bite Size": 12.66579488137493
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 9.04,
+   "Bite Size": 10.955971566690595
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 36.01,
+   "Bite Size": 7.4217881995204955
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 13.69,
+   "Bite Size": 13.274762400934609
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 3.31,
+   "Bite Size": 6.24949124949125
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 5.67,
+   "Bite Size": 51.161521671343934
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 83.29,
+   "Bite Size": 36.637569032652124
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 3.33,
+   "Bite Size": 14.834499940680983
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 15.58,
+   "Bite Size": 26.027653870019787
+  },
+  {
+   "kind": "25. Arisarum vulgare",
+   "true": 19.11,
+   "Bite Size": 18.652695271956365
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 42.0,
+   "Bite Size": 45.57504372803569
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 4.45,
+   "Bite Size": 5.423997883317899
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 49.58,
+   "Bite Size": 19.8683237518189
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 17.3,
+   "Bite Size": 8.186644710692182
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 10.28,
+   "Bite Size": 9.339240104474811
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 16.65,
+   "Bite Size": 19.351259472603225
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 65.73,
+   "Bite Size": 19.83651108618756
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 48.78,
+   "Bite Size": 51.75589110043468
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 3.28,
+   "Bite Size": 3.246242177924005
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 31.65,
+   "Bite Size": 30.87511802415147
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 18.88,
+   "Bite Size": 13.703168457217647
+  },
+  {
+   "kind": "26. Euonymus japonicus",
+   "true": 46.39,
+   "Bite Size": 16.54371484917099
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 29.47,
+   "Bite Size": 14.2894051712145
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 24.99,
+   "Bite Size": 19.185091683971933
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 22.17,
+   "Bite Size": 23.127921330392933
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 30.36,
+   "Bite Size": 13.673652281814421
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 7.74,
+   "Bite Size": 7.558122826680461
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 23.31,
+   "Bite Size": 22.38993535054526
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 5.8,
+   "Bite Size": 16.428981176376418
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 14.43,
+   "Bite Size": 14.558839043946126
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 3.18,
+   "Bite Size": 3.4141565305992487
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 33.63,
+   "Bite Size": 26.28539201453801
+  },
+  {
+   "kind": "27. Ilex perado ssp azorica",
+   "true": 25.67,
+   "Bite Size": 24.93605185387538
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.86,
+   "Bite Size": 2.1179313678105367
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 3.02,
+   "Bite Size": 3.1114638414243503
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 19.98,
+   "Bite Size": 16.681003877874268
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.7,
+   "Bite Size": 3.46003204557593
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 6.03,
+   "Bite Size": 6.274756931940943
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 5.5,
+   "Bite Size": 6.540557327987803
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 17.51,
+   "Bite Size": 16.543938930198223
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 2.23,
+   "Bite Size": 1.4467142422295127
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 37.39,
+   "Bite Size": 36.96451437662489
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 58.68,
+   "Bite Size": 20.557188856222876
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 3.77,
+   "Bite Size": 10.395122053960698
+  },
+  {
+   "kind": "28. Magnolia soulangeana",
+   "true": 11.7,
+   "Bite Size": 11.771867991028516
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 14.44,
+   "Bite Size": 9.86812861164617
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 6.36,
+   "Bite Size": 4.857776135943849
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 3.7,
+   "Bite Size": 3.7542404824726723
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 3.58,
+   "Bite Size": 3.946070371588293
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 29.43,
+   "Bite Size": 30.638402760660586
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 11.7,
+   "Bite Size": 11.981008182644711
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 2.42,
+   "Bite Size": 2.3865591884793043
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 26.26,
+   "Bite Size": 41.33888240369487
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 3.18,
+   "Bite Size": 3.051873321682793
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 37.78,
+   "Bite Size": 50.139198218262806
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 11.0,
+   "Bite Size": 9.753919982143854
+  },
+  {
+   "kind": "29. Buxus sempervirens",
+   "true": 33.99,
+   "Bite Size": 31.33527287319422
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 27.68,
+   "Bite Size": 17.220831492661855
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 2.45,
+   "Bite Size": 1.6749688667496887
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 5.76,
+   "Bite Size": 5.795427387875408
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 2.87,
+   "Bite Size": 10.739047333508227
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 50.49,
+   "Bite Size": 18.40957043652826
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 7.57,
+   "Bite Size": 8.983501862692922
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 64.76,
+   "Bite Size": 19.809538398692812
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 21.35,
+   "Bite Size": 12.662567339609295
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 2.39,
+   "Bite Size": 2.3420069441694062
+  },
+  {
+   "kind": "3. Populus nigra",
+   "true": 14.41,
+   "Bite Size": 7.710094083878169
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 3.63,
+   "Bite Size": 1.9652480667940213
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 17.12,
+   "Bite Size": 19.340510486151036
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 6.67,
+   "Bite Size": 6.604602757456633
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 2.14,
+   "Bite Size": 2.1754908521929286
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 26.75,
+   "Bite Size": 5.482406184032682
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 19.58,
+   "Bite Size": 15.702230259192284
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 77.83,
+   "Bite Size": 28.37986958702558
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 56.06,
+   "Bite Size": 32.62312826988995
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 3.63,
+   "Bite Size": 3.636147273722541
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 6.41,
+   "Bite Size": 5.699681657176165
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 2.5,
+   "Bite Size": 0.4082352846819534
+  },
+  {
+   "kind": "30. Urtica dioica",
+   "true": 7.91,
+   "Bite Size": 7.343207756430897
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 3.72,
+   "Bite Size": 7.923848726524311
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 21.65,
+   "Bite Size": 9.316164276655936
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 3.58,
+   "Bite Size": 12.4446393334795
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 56.86,
+   "Bite Size": 20.79294603214308
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 46.16,
+   "Bite Size": 18.567251461988302
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 58.1,
+   "Bite Size": 32.1943215865316
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 6.1,
+   "Bite Size": 16.06628606072854
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 50.15,
+   "Bite Size": 15.737610587642955
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 2.19,
+   "Bite Size": 0.0
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 41.09,
+   "Bite Size": 13.770017189903193
+  },
+  {
+   "kind": "31. Podocarpus sp",
+   "true": 73.38,
+   "Bite Size": 39.28507755393118
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 3.37,
+   "Bite Size": 3.444898184426908
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 3.86,
+   "Bite Size": 4.018925386121383
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 9.13,
+   "Bite Size": 9.292714742516766
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 10.99,
+   "Bite Size": 11.36783385473597
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 3.7,
+   "Bite Size": 6.522869022869023
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 3.47,
+   "Bite Size": 3.577369941042601
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 5.97,
+   "Bite Size": 5.304328799095583
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 62.21,
+   "Bite Size": 47.21656929035646
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 7.73,
+   "Bite Size": 7.699013106690328
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 2.49,
+   "Bite Size": 2.68088877634994
+  },
+  {
+   "kind": "32. Acca sellowiana",
+   "true": 77.5,
+   "Bite Size": 71.19270788545877
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 8.08,
+   "Bite Size": 8.07257379238218
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 21.2,
+   "Bite Size": 12.198327678786098
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 9.27,
+   "Bite Size": 10.9049605693901
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 11.52,
+   "Bite Size": 13.990699823816538
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 6.36,
+   "Bite Size": 6.304312749233571
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 3.64,
+   "Bite Size": 3.663958064341547
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 5.17,
+   "Bite Size": 5.108297409739619
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 56.35,
+   "Bite Size": 69.75250380158356
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 54.75,
+   "Bite Size": 56.01494432363801
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 19.96,
+   "Bite Size": 18.711060454843416
+  },
+  {
+   "kind": "33. Hydrangea sp",
+   "true": 12.45,
+   "Bite Size": 10.777361976392045
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 16.43,
+   "Bite Size": 11.26005361930295
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 40.62,
+   "Bite Size": 16.26005406668224
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 34.5,
+   "Bite Size": 19.81073671177147
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 28.13,
+   "Bite Size": 14.51550009748489
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 21.93,
+   "Bite Size": 12.92375055587863
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 4.64,
+   "Bite Size": 8.226814031715522
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 24.3,
+   "Bite Size": 22.83257532689028
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 82.85,
+   "Bite Size": 60.19347903977069
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 63.54,
+   "Bite Size": 13.822564650240293
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 34.04,
+   "Bite Size": 18.591566905260525
+  },
+  {
+   "kind": "34. Pseudosasa japonica",
+   "true": 22.31,
+   "Bite Size": 0.0
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 24.69,
+   "Bite Size": 26.019890293095198
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 6.04,
+   "Bite Size": 6.550562511917625
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 45.66,
+   "Bite Size": 27.578416803887706
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 10.95,
+   "Bite Size": 10.639763707390008
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 9.41,
+   "Bite Size": 5.461698542067733
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 11.69,
+   "Bite Size": 12.47089197124633
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 9.27,
+   "Bite Size": 8.557410536162577
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 9.17,
+   "Bite Size": 9.085932769903211
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 77.63,
+   "Bite Size": 27.981993984537436
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 32.36,
+   "Bite Size": 29.90300512101203
+  },
+  {
+   "kind": "35. Magnolia grandiflora",
+   "true": 4.84,
+   "Bite Size": 3.9261313001287257
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 59.07,
+   "Bite Size": 36.114985418515765
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 36.7,
+   "Bite Size": 33.41068435004501
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 6.31,
+   "Bite Size": 18.449660595470124
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 2.14,
+   "Bite Size": 6.944359718055225
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 45.47,
+   "Bite Size": 12.83503167171578
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 6.55,
+   "Bite Size": 17.86845952747175
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 19.5,
+   "Bite Size": 11.897264002903594
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 43.79,
+   "Bite Size": 5.7071545280275835
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 6.65,
+   "Bite Size": 9.914023192158734
+  },
+  {
+   "kind": "36. Geranium sp",
+   "true": 25.36,
+   "Bite Size": 13.907707263723912
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 10.52,
+   "Bite Size": 8.351437574618833
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 16.13,
+   "Bite Size": 16.135163674762406
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 8.59,
+   "Bite Size": 9.723536213602438
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 28.71,
+   "Bite Size": 31.319095748119732
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 12.35,
+   "Bite Size": 6.553766836813083
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 12.51,
+   "Bite Size": 14.41601216113504
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 28.62,
+   "Bite Size": 42.70902787038272
+  },
+  {
+   "kind": "4. Alnus sp",
+   "true": 32.75,
+   "Bite Size": 45.39875981988372
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 21.42,
+   "Bite Size": 18.550879468884734
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 8.09,
+   "Bite Size": 5.717569496192076
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 7.85,
+   "Bite Size": 3.284313725490196
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 13.06,
+   "Bite Size": 12.165659101670466
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 5.41,
+   "Bite Size": 3.0642904181758315
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 5.52,
+   "Bite Size": 10.19590675276349
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 3.28,
+   "Bite Size": 14.9087812616648
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 2.15,
+   "Bite Size": 4.139701182486418
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 9.05,
+   "Bite Size": 1.232806033394443
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 37.46,
+   "Bite Size": 7.446450428396573
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 45.5,
+   "Bite Size": 18.17009790097095
+  },
+  {
+   "kind": "5. Quercus robur",
+   "true": 2.29,
+   "Bite Size": 2.1413671521662883
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 8.21,
+   "Bite Size": 7.701711491442543
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 20.74,
+   "Bite Size": 16.98355601233299
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 4.17,
+   "Bite Size": 5.034458213349726
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 22.91,
+   "Bite Size": 15.060076925695224
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 47.83,
+   "Bite Size": 25.112062621261792
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 8.41,
+   "Bite Size": 2.799466768234622
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 19.97,
+   "Bite Size": 9.828668856822057
+  },
+  {
+   "kind": "6. Crataegus monogyna",
+   "true": 51.34,
+   "Bite Size": 26.85441287402565
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 4.59,
+   "Bite Size": 30.374448929481574
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 18.6,
+   "Bite Size": 24.68765804409313
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 3.0,
+   "Bite Size": 30.812553208519184
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 11.11,
+   "Bite Size": 20.48160519547026
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 20.14,
+   "Bite Size": 30.347300617570887
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 5.4,
+   "Bite Size": 10.099717613836923
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 9.7,
+   "Bite Size": 11.112953367875647
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 3.55,
+   "Bite Size": 3.7372675535578352
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 23.0,
+   "Bite Size": 33.588593010966925
+  },
+  {
+   "kind": "7. Ilex aquifolium",
+   "true": 39.46,
+   "Bite Size": 40.26631929367492
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 5.71,
+   "Bite Size": 6.722028205059849
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 4.48,
+   "Bite Size": 3.9875110026074103
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 7.1,
+   "Bite Size": 8.723062646378647
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 5.18,
+   "Bite Size": 3.5650944031609906
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 9.94,
+   "Bite Size": 10.139750157275097
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 8.39,
+   "Bite Size": 7.031103087743052
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 23.97,
+   "Bite Size": 15.676100187922476
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 39.03,
+   "Bite Size": 48.654949374900006
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 49.87,
+   "Bite Size": 15.258316857216538
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 5.49,
+   "Bite Size": 5.913897193108983
+  },
+  {
+   "kind": "8. Nerium oleander",
+   "true": 16.75,
+   "Bite Size": 13.835167502832174
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 31.36,
+   "Bite Size": 17.984086449819074
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 23.7,
+   "Bite Size": 11.634232347667016
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 4.12,
+   "Bite Size": 10.116817011095785
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 50.97,
+   "Bite Size": 13.677829043923683
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 13.27,
+   "Bite Size": 0.9468707229065572
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 31.38,
+   "Bite Size": 19.4449634239232
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 21.97,
+   "Bite Size": 17.508834455888127
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 14.21,
+   "Bite Size": 17.087399236317353
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 16.93,
+   "Bite Size": 19.390448325256774
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 34.68,
+   "Bite Size": 20.057800018755167
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 7.86,
+   "Bite Size": 11.431118550323848
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 4.24,
+   "Bite Size": 6.005672972338928
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 37.19,
+   "Bite Size": 8.57893712283434
+  },
+  {
+   "kind": "9. Betula pubescens",
+   "true": 30.85,
+   "Bite Size": 10.545317970898605
+  }
+ ]
+}

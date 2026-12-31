@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bite Size</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2C26 8 28 20 16 30 4 20 6 8 16 2Z' fill='%23206b3a'/><circle cx='25' cy='13' r='6' fill='%23fff'/></svg>">
+<style>
+@font-face{font-family:Bricolage;src:url(Bricolage.ttf);font-weight:200 800;font-display:swap}
+:root{--ground:#e4ede4;--ink:#0f2a1b;--leaf:#1f6b3b;--bite:#ff5436;--card:#fff;--soft:#4a6354;--line:#bfd0c3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.5 system-ui,"Segoe UI",sans-serif}
+.wrap{max-width:1300px;margin:0 auto;padding:30px clamp(16px,3vw,40px) 60px}
+h1{font:750 clamp(2.6rem,6.4vw,4.9rem)/.92 Bricolage,sans-serif;letter-spacing:-.04em;margin:0 0 12px}
+h1 i{font-style:normal;position:relative;display:inline-block}
+.lead{margin:0 0 22px;font-size:1.13rem;max-width:56ch}
+.bar{display:flex;flex-wrap:wrap;gap:11px;align-items:center}
+button,.file,.link{font:650 1.02rem/1.15 Bricolage,sans-serif;border:0;border-radius:99px;padding:13px 21px;background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.file:hover,.link:hover{background:#f1f8d9}
+.main{background:var(--leaf);color:#fff}.main:hover{background:#17522d!important}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible,input[type=file]:focus-visible+.file{outline:3px solid var(--bite);outline-offset:3px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+#tell{min-height:1.6em;margin:12px 0;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(290px,1fr);gap:24px;align-items:start}
+.stage{border-radius:14px;overflow:hidden;background:#fff}
+.stage canvas{display:block;width:100%;height:auto}
+.slide{display:grid;grid-template-columns:auto auto 1fr auto;gap:12px;align-items:center;margin:14px 0 0;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--leaf);height:28px}
+.tick{display:inline-flex;gap:8px;align-items:center;font-weight:500}.tick input{width:19px;height:19px;accent-color:var(--bite)}
+.big{font:760 clamp(4rem,8vw,6.4rem)/.85 Bricolage,sans-serif;letter-spacing:-.05em;margin:0;font-variant-numeric:tabular-nums}
+.big small{font-size:.45em;letter-spacing:-.02em}
+.under{margin:8px 0 18px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:right;padding:0 0 7px 10px;color:var(--soft);font-size:.92rem;line-height:1.2;vertical-align:bottom}
+td{text-align:right;padding:8px 0 8px 10px;border-top:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+.meter{display:block;height:9px;border-radius:9px;background:var(--leaf);overflow:hidden;min-width:70px}.meter b{display:block;height:100%;background:var(--bite);margin-left:auto;border-left:2px solid var(--ground)}
+tr.on td{background:#f1f8d9}
+.scale{display:flex;gap:10px;align-items:center;margin:18px 0 14px;font-size:.97rem}.scale input{width:112px;font:inherit;padding:8px 10px;border:2px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+.note{color:var(--soft);font-size:.95rem;margin:16px 0 0}
+.empty{background:var(--card);border-radius:14px;padding:26px 28px;max-width:660px}.empty ul{margin:6px 0 0;padding-left:20px}
+[hidden]{display:none!important}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.slide{grid-template-columns:auto 1fr auto}.slide button{grid-column:1/-1;justify-self:start}}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Bite Size</h1>
+<p class="lead">Photograph leaves that insects have eaten. See how much is gone, and watch it grow back.</p>
+<div class="bar"><input type="file" id="file" accept="image/*"><label class="file main" for="file">Choose a photo</label><button data-s="bees">Cut by leafcutter bees</button><button data-s="computer" data-truth="23.2">Eaten by the computer</button></div>
+<p id="tell" role="status"></p>
+<div class="empty" id="empty"><b>For a good result</b><ul><li>Lay the leaves flat on plain paper, not touching each other.</li><li>Take the photo from straight above.</li><li>Use paper of a different colour from the leaves.</li></ul></div>
+<div class="two" id="work" hidden>
+<div><div class="stage"><canvas id="cv" aria-label="The leaves"></canvas></div>
+<div class="slide"><button id="play" class="main">Grow back</button><span>Eaten</span><input type="range" id="t" min="0" max="1000" value="0" aria-label="From eaten to whole"><span>Whole</span></div>
+<div class="bar" style="margin-top:12px"><label class="tick"><input type="checkbox" id="mark" checked>Mark what is missing</label></div></div>
+<section><p class="big"><span id="pc"></span><small>%</small></p><p class="under" id="under"></p>
+<table><thead><tr><th>Leaf</th><th></th><th>Eaten</th><th>Bites at<br>the edge</th><th>Holes</th><th id="cmh" hidden>Eaten<br>cm²</th></tr></thead><tbody id="rows"></tbody></table>
+<label class="scale">Longest leaf, in cm <input type="number" id="cm" min="0.1" step="any" placeholder="Optional"></label>
+<div class="bar"><button id="csv">Save as spreadsheet</button><a class="link" id="gif" download>Save as GIF</a></div>
+<p class="note">The missing edge is an estimate. If a whole end of the leaf is gone, the true loss may be larger.</p></section>
+</div></div>
+<script>
+const $=i=>document.getElementById(i),cv=$("cv"),g=cv.getContext("2d");let d=null,A,B,W,over=0,play=0,turn=0;
+const tell=t=>$("tell").textContent=t||"";
+const load=async u=>{const i=new Image;i.src=u;await i.decode();return i};
+const pixels=i=>{const c=document.createElement("canvas");c.width=d.width;c.height=d.height;const x=c.getContext("2d",{willReadFrequently:true});x.drawImage(i,0,0);return x.getImageData(0,0,d.width,d.height)};
+async function send(blob,truth){const mine=++turn;play=0;tell("Looking at the leaves…");
+ try{const f=new FormData;f.append("file",blob);const r=await fetch("api/leaves",{method:"POST",body:f}),j=await r.json();if(mine!=turn)return;if(!r.ok)throw new Error(typeof j.detail=="string"?j.detail:"That did not work.");
+  d=j;const[a,b,w]=await Promise.all([load(j.photo),load(j.whole),load(j.when)]);if(mine!=turn)return;A=pixels(a);B=pixels(b);W=pixels(w);cv.width=d.width;cv.height=d.height;$("empty").hidden=true;$("work").hidden=false;$("gif").href="api/gif/"+j.id;$("t").value=0;tell(truth?`This leaf was whole. The computer ate ${truth}% of it, so you can check the answer.`:"");table();draw();
+  if(j.percent>.05)setTimeout(()=>mine==turn&&start(),1400)}catch(e){if(mine==turn)tell(e.message)}}
+$("file").onchange=e=>{const f=e.target.files[0];if(f)send(f);e.target.value=""};
+document.querySelectorAll("[data-s]").forEach(b=>b.onclick=async()=>{const r=await fetch("sample/"+b.dataset.s);send(await r.blob(),b.dataset.truth)});
+let spots=null;
+function draw(){
+ const t=$("t").value/1000,o=new ImageData(new Uint8ClampedArray(A.data),d.width,d.height),q=o.data,m=$("mark").checked,s=t*1.12;
+ if(!spots||spots.for!==W){spots=[];for(let i=0;i<W.data.length;i+=4)if(W.data[i])spots.push(i);spots.for=W}
+ for(const i of spots){const w=(W.data[i]-5)/250,a=Math.max(0,Math.min(1,(s-w)/.05)),e=t>0&&t<1?.65*Math.max(0,1-Math.abs(s-.03-w)/.05):0,r=m?.72:0;
+  for(let k=0;k<3;k++){const p=A.data[i+k]*(1-r)+[255,84,54][k]*r,v=p*(1-a)+B.data[i+k]*a;q[i+k]=v*(1-e)+[226,255,130][k]*e}}
+ g.putImageData(o,0,0);const u=d.width/1000;g.font=`700 ${21*u+4}px Bricolage,sans-serif`;g.textAlign="center";g.textBaseline="middle";
+ if(d.leaves.length>1)for(const l of d.leaves){g.fillStyle=over==l.n?"#ff5436":"#0f2a1bd9";g.beginPath();g.arc(l.x,l.y,17*u+3,0,7);g.fill();g.fillStyle="#fff";g.fillText(l.n,l.x,l.y+1*u)}
+}
+$("t").oninput=()=>{play=0;draw()};$("mark").onchange=draw;
+function start(){const id=++play,t0=performance.now(),still=matchMedia("(prefers-reduced-motion:reduce)").matches;if(still){$("t").value=1000;draw();return}
+ (function step(n){if(id!=play)return;const k=Math.min(1,(n-t0)/2600);$("t").value=k*1000;draw();if(k<1)requestAnimationFrame(step)})(t0)}
+$("play").onclick=start;
+const cm2=()=>{const v=+$("cm").value;if(!(v>0))return null;const s=v/Math.max(...d.leaves.map(l=>l.length_px));return s*s};
+function table(){
+ $("pc").textContent=d.percent.toFixed(d.percent<10?1:0);const n=d.leaves.length,k=cm2(),e=d.leaves.reduce((a,l)=>a+l.eaten_px,0);
+ $("under").textContent=(n==1?"of this leaf has been eaten":`of these ${n} leaves has been eaten`)+(k?`: ${(e*k).toFixed(1)} cm² of leaf`:"")+".";$("cmh").hidden=!k;const b=$("rows");b.textContent="";
+ for(const l of d.leaves){const r=document.createElement("tr");r.innerHTML=`<td>${l.n}</td><td style="width:32%"><span class="meter"><b style="width:${l.percent}%"></b></span></td><td>${l.percent.toFixed(1)}%</td><td>${l.edge_bites}</td><td>${l.holes}</td>`+(k?`<td>${(l.eaten_px*k).toFixed(1)}</td>`:"");r.onpointerenter=()=>{over=l.n;r.className="on";draw()};r.onpointerleave=()=>{over=0;r.className="";draw()};b.append(r)}}
+$("cm").oninput=()=>d&&table();
+$("csv").onclick=()=>{const k=cm2(),t=[["leaf","eaten_percent","bites_at_edge","holes",...(k?["leaf_left_cm2","eaten_cm2"]:[])],...d.leaves.map(l=>[l.n,l.percent.toFixed(2),l.edge_bites,l.holes,...(k?[(l.left_px*k).toFixed(3),(l.eaten_px*k).toFixed(3)]:[])])],a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t.map(r=>r.join(",")).join("\n")],{type:"text/csv"}));a.download="leaves.csv";a.click()};
+</script>
+</body></html>
